@@ -40,6 +40,7 @@ PUSH_RE = re.compile(
     r"<script[^>]*>\s*self\.__next_f\.push\(\[1,(\".*?\")\]\)\s*;?\s*</script>",
     re.S)
 MARKER = '{"relationTo":"algolia-hit","value":'
+IMG_P_RE = re.compile(r"^<p><img [^>]*/></p>")
 
 
 def fetch(url: str, tries: int = 3) -> str:
@@ -119,9 +120,6 @@ def parse_iso(s: str | None) -> dt.datetime | None:
 
 def describe(b: dict) -> str:
     parts = []
-    img = b.get("thumbnail")
-    if img:
-        parts.append(f'<p><img src="{html.escape(img)}" alt=""/></p>')
     facts = []
     price = money((b.get("displayPrice") or {}).get("currentPrice"))
     if price:
@@ -160,6 +158,7 @@ def update_state(state: dict, bundles: list[dict], now: dt.datetime) -> dict:
             "category": category_of(b),
             "end_date": b.get("endDate"),
             "description": describe(b),
+            "image": b.get("thumbnail") or b.get("titleImageUrl"),
         })
         items[key] = entry
     cutoff = now - dt.timedelta(days=KEEP_DAYS)
@@ -171,7 +170,8 @@ def update_state(state: dict, bundles: list[dict], now: dt.datetime) -> dict:
 def build_rss(title: str, link: str, desc: str, self_url: str | None,
               entries: list[tuple[str, dict]], now: dt.datetime) -> str:
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
-           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
+           'xmlns:media="http://search.yahoo.com/mrss/">',
            "<channel>",
            f"<title>{escape(title)}</title>",
            f"<link>{escape(link)}</link>",
@@ -190,8 +190,13 @@ def build_rss(title: str, link: str, desc: str, self_url: str | None,
                 f'<guid isPermaLink="false">humble-{escape(key)}</guid>',
                 f"<category>{escape(e['category'])}</category>",
                 f"<pubDate>{format_datetime(first)}</pubDate>",
-                f"<description>{escape(e['description'])}</description>",
-                "</item>"]
+                # Older state entries had the image inline; drop it there too.
+                f"<description>{escape(IMG_P_RE.sub('', e['description']))}</description>"]
+        if e.get("image"):
+            img = escape(e["image"], {'"': "&quot;"})
+            out += [f'<media:content url="{img}" medium="image"/>',
+                    f'<media:thumbnail url="{img}"/>']
+        out.append("</item>")
     out += ["</channel>", "</rss>", ""]
     return "\n".join(out)
 
