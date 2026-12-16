@@ -5,16 +5,46 @@
 <link>https://www.humblebundle.com/bundles</link>
 <description>New Humble Bundle bundles (books)</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 11:43:33 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:00:39 +0000</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://Wedbeveloper.github.io/humble-rss/books.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Humble Comics Bundle: The Robotech Collection by Titan Comics</title>
+<link>https://www.humblebundle.com/books/robotech-collection-titan-comics-books</link>
+<guid isPermaLink="false">humble-robotechcollectiontitancomics_bookbundle</guid>
+<category>books</category>
+<pubDate>Wed, 16 Dec 2026 21:00:39 +0000</pubDate>
+<description>&lt;p&gt;Full bundle: $18.00 · Value: $254.86 · 14 items · Ends Jan 06, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Robotech Archives: Sentinels Omnibus 1&lt;/li&gt;&lt;li&gt;Robotech Archives: Sentinels Omnibus 2&lt;/li&gt;&lt;li&gt;Robotech Archives: The Macross Saga Omnibus 1&lt;/li&gt;&lt;li&gt;Robotech Archives: The Macross Saga Omnibus 2&lt;/li&gt;&lt;li&gt;Robotech Archives: The Macross Saga Omnibus 3&lt;/li&gt;&lt;li&gt;Robotech Volume 2: Bye Bye Mars&lt;/li&gt;&lt;li&gt;Robotech Volume 3: Blind Game&lt;/li&gt;&lt;li&gt;Robotech Volume 4: Lisa&amp;#x27;s Report&lt;/li&gt;&lt;li&gt;Robotech Volume 5: Showdown&lt;/li&gt;&lt;li&gt;Robotech Volume 6: Event Horizon&lt;/li&gt;&lt;li&gt;Robotech Volume 1: Countdown&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 3 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/8a92f50f5dd48ecc2b37a0ab6d74edfdea028847.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/8a92f50f5dd48ecc2b37a0ab6d74edfdea028847.jpg"/>
+</item>
+<item>
+<title>Holiday Encore 2026: Robotics and Electronics from Beginner to Expert by Apress</title>
+<link>https://www.humblebundle.com/books/robotics-and-electronics-from-beginner-to-expert-apress-books-holiday-encore-2026</link>
+<guid isPermaLink="false">humble-roboticsandelectronicsfrombeginnertoexpertapress_holidayencore2026_bookbundle</guid>
+<category>books</category>
+<pubDate>Wed, 16 Dec 2026 21:00:39 +0000</pubDate>
+<description>&lt;p&gt;Full bundle: $25.00 · Value: $1,274.00 · 24 items · Ends Dec 18, 2026 17:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AI for Robotics&lt;/li&gt;&lt;li&gt;Building Serverless Robotics with AWS, AI, and ROS 2&lt;/li&gt;&lt;li&gt;Beginning Robotics with Raspberry Pi and Arduino&lt;/li&gt;&lt;li&gt;Robot Operating System (ROS) for Absolute Beginners&lt;/li&gt;&lt;li&gt;Beginning MicroPython with the Raspberry Pi Pico&lt;/li&gt;&lt;li&gt;Electronics Projects with the ESP8266 and ESP32&lt;/li&gt;&lt;li&gt;Electronics for Beginners&lt;/li&gt;&lt;li&gt;Learn Electronics with Raspberry Pi&lt;/li&gt;&lt;li&gt;Circuit Design and Simulation Quick Start Guide&lt;/li&gt;&lt;li&gt;ABCs of Electronics&lt;/li&gt;&lt;li&gt;Robotic Vehicles Design&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 13 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/ec9ac0e19566244a643087dc7277a62f7b47297d.png" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/ec9ac0e19566244a643087dc7277a62f7b47297d.png"/>
+</item>
+<item>
+<title>Holiday Encore 2026: Linux: All the Things by O'Reilly</title>
+<link>https://www.humblebundle.com/books/linux-all-things-oreilly-books-holiday-encore-2026</link>
+<guid isPermaLink="false">humble-linuxallthingsoreilly_holidayencore2026_bookbundle</guid>
+<category>books</category>
+<pubDate>Wed, 16 Dec 2026 21:00:39 +0000</pubDate>
+<description>&lt;p&gt;Full bundle: $25.00 · Value: $870.00 · 15 items · Ends Dec 17, 2026 17:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Learning Kali Linux&lt;/li&gt;&lt;li&gt;Linux Pocket Guide&lt;/li&gt;&lt;li&gt;Learning Git&lt;/li&gt;&lt;li&gt;Practical Linux System Administration&lt;/li&gt;&lt;li&gt;Version Control with Git&lt;/li&gt;&lt;li&gt;Kubernetes: Up and Running&lt;/li&gt;&lt;li&gt;Network Programmability and Automation&lt;/li&gt;&lt;li&gt;Learning Modern Linux&lt;/li&gt;&lt;li&gt;Efficient Linux at the Command Line: Boost Your Command-Line Skills&lt;/li&gt;&lt;li&gt;Linux Cookbook&lt;/li&gt;&lt;li&gt;Linux Observability with BPF&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 4 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/6c67544a051688a437b8498f4b7d4484d5f8a4d3.png" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/6c67544a051688a437b8498f4b7d4484d5f8a4d3.png"/>
+</item>
 <item>
 <title>The New Programming Paradigm with Python and Rust by Apress Springer</title>
 <link>https://www.humblebundle.com/books/the-new-programming-paradigm-with-python-and-rust-by-apress-springer</link>
 <guid isPermaLink="false">humble-thenewprogrammingparadigmwithpythonandrustbyapressspringer_bookbundle</guid>
 <category>books</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,294.77 · 23 items · Ends Jan 12, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Deep Learning with Rust: Mastering Efficient and Safe Neural Networks in the Rust Ecosystem&lt;/li&gt;&lt;li&gt;Beginning Axum: Learning Modern Web Development With Rust&lt;/li&gt;&lt;li&gt;The Django Admin Handbook: The Ultimate Guide to Building Your Back Office in Hours, Not Days&lt;/li&gt;&lt;li&gt;Advanced Forecasting with Python: Mastering Modern Forecasting Techniques with Machine Learning and Cloud Tools&lt;/li&gt;&lt;li&gt;Numerical Python: Scientific Computing and Data Science Applications with Numpy, SciPy and Matplotlib&lt;/li&gt;&lt;li&gt;Beginning Python: From Novice to Professional&lt;/li&gt;&lt;li&gt;Advanced Rust: Exploring Power Features of Rust for Intermediate and Advanced Developers&lt;/li&gt;&lt;li&gt;Python for Engineers and Scientists: A Complete Hands-On Journey from Core Python to Numerical and Scientific Applications&lt;/li&gt;&lt;li&gt;Mastering Algorithms with Python: A Practical Approach to Problem Solving and Python Implementation&lt;/li&gt;&lt;li&gt;Applied AI with LLMs: Create, Deploy, and Monetize Intelligent Applications&lt;/li&gt;&lt;li&gt;Blender Scripting with Python: Automate Tasks, Write Helper Tools, and Procedurally Generate Models in Blender 4&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 12 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,294.77 · 23 items · Ends Jan 16, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Deep Learning with Rust: Mastering Efficient and Safe Neural Networks in the Rust Ecosystem&lt;/li&gt;&lt;li&gt;Beginning Axum: Learning Modern Web Development With Rust&lt;/li&gt;&lt;li&gt;The Django Admin Handbook: The Ultimate Guide to Building Your Back Office in Hours, Not Days&lt;/li&gt;&lt;li&gt;Advanced Forecasting with Python: Mastering Modern Forecasting Techniques with Machine Learning and Cloud Tools&lt;/li&gt;&lt;li&gt;Numerical Python: Scientific Computing and Data Science Applications with Numpy, SciPy and Matplotlib&lt;/li&gt;&lt;li&gt;Beginning Python: From Novice to Professional&lt;/li&gt;&lt;li&gt;Advanced Rust: Exploring Power Features of Rust for Intermediate and Advanced Developers&lt;/li&gt;&lt;li&gt;Python for Engineers and Scientists: A Complete Hands-On Journey from Core Python to Numerical and Scientific Applications&lt;/li&gt;&lt;li&gt;Mastering Algorithms with Python: A Practical Approach to Problem Solving and Python Implementation&lt;/li&gt;&lt;li&gt;Applied AI with LLMs: Create, Deploy, and Monetize Intelligent Applications&lt;/li&gt;&lt;li&gt;Blender Scripting with Python: Automate Tasks, Write Helper Tools, and Procedurally Generate Models in Blender 4&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 12 more&lt;/p&gt;</description>
 <media:content url="https://hb-prd.imgix.net/product-media/a8d3895a05059114cfa43ebd953749777f5e8515.jpg" medium="image"/>
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/a8d3895a05059114cfa43ebd953749777f5e8515.jpg"/>
 </item>
@@ -57,6 +87,16 @@
 <description>&lt;p&gt;Full bundle: $10.00 · Value: $290.30 · 23 items · Ends Dec 31, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Night&amp;#x27;s Black Agents&lt;/li&gt;&lt;li&gt;Dracula Unredacted&lt;/li&gt;&lt;li&gt;The Thrill of Dracula&lt;/li&gt;&lt;li&gt;The Zalozhniy Quartet&lt;/li&gt;&lt;li&gt;Double Tap&lt;/li&gt;&lt;li&gt;Director&amp;#x27;s Screen &amp;amp; Resource Guide&lt;/li&gt;&lt;li&gt;The Persephone Extraction&lt;/li&gt;&lt;li&gt;Director&amp;#x27;s Handbook&lt;/li&gt;&lt;li&gt;The Hawkins Papers&lt;/li&gt;&lt;li&gt;The New Gothic&lt;/li&gt;&lt;li&gt;Dust &amp;amp; Mirrors&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 12 more&lt;/p&gt;</description>
 <media:content url="https://hb-prd.imgix.net/product-media/b8253fe6fd03dfa1c64c4421a55c116184117f8b.jpg" medium="image"/>
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/b8253fe6fd03dfa1c64c4421a55c116184117f8b.jpg"/>
+</item>
+<item>
+<title>Linux Networking, Security, and DevOps by Apress</title>
+<link>https://www.humblebundle.com/books/linux-networking-security-and-devops-apress-books</link>
+<guid isPermaLink="false">humble-linuxnetworkingsecurityanddevopsapress_bookbundle</guid>
+<category>books</category>
+<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,274.77 · 22 items · Ends Dec 30, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Foundations of Linux Debugging, Disassembling, and Reversing&lt;/li&gt;&lt;li&gt;DevSecOps and DevOps for Linux: The Foundations&lt;/li&gt;&lt;li&gt;Linux Security Foundations: A Practical Guide to System Processes, Permissions, and Protection&lt;/li&gt;&lt;li&gt;Executable Files for Linux: Under the Hood of ELFs for Flexible and Secure Low-Level Coding&lt;/li&gt;&lt;li&gt;C Programming for System, Network, and Cloud Engineers: Techniques for Processes, Memory, Network Applications, and Linux Namespaces&lt;/li&gt;&lt;li&gt;Practical RHEL AI: Designing, Deploying and Scaling AI Solutions with Red Hat Enterprise Linux&lt;/li&gt;&lt;li&gt;Kubernetes for Absolute Beginners: Getting Familiar with K8s and Container Technologies&lt;/li&gt;&lt;li&gt;Modern Infrastructure Automation: Building Production-Ready Pipelines with Bash, Ansible and Python&lt;/li&gt;&lt;li&gt;Mastering DevSecOps: Secure Software Delivery from Code to Cloud&lt;/li&gt;&lt;li&gt;Beginning Linux SysAdmin: Getting Started with Linux System Administration&lt;/li&gt;&lt;li&gt;Supercomputers for Linux SysAdmins: Managing Modern HPC Clusters and Supercomputers from Software to Hardware&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 11 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/743e5e1dc2782435a0fade28d6b35926e3c7af48.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/743e5e1dc2782435a0fade28d6b35926e3c7af48.jpg"/>
 </item>
 <item>
 <title>Humble Tech Book Bundle: Engineering Leadership &amp; Agile Excellence by Pragmatic</title>
@@ -177,16 +217,6 @@
 <description>&lt;p&gt;Full bundle: $18.00 · Value: $287.84 · 16 items · Ends Dec 24, 2026 19:00 UTC · Platforms: epub&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Yoga for Warriors&lt;/li&gt;&lt;li&gt;The Language of Yoga&lt;/li&gt;&lt;li&gt;Gravity &amp;amp; Grace&lt;/li&gt;&lt;li&gt;Yoga Nidra&lt;/li&gt;&lt;li&gt;Awakening Kundalini&lt;/li&gt;&lt;li&gt;Yoga &amp;amp; Psyche&lt;/li&gt;&lt;li&gt;The Energy Medicine Yoga Prescription&lt;/li&gt;&lt;li&gt;MetaAnatomy&lt;/li&gt;&lt;li&gt;Original Light&lt;/li&gt;&lt;li&gt;Art of Attention&lt;/li&gt;&lt;li&gt;Tending the Heart Fire&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 5 more&lt;/p&gt;</description>
 <media:content url="https://hb-prd.imgix.net/product-media/c3d24751e2b744077aa54beee9c436fcd995cfde.jpg" medium="image"/>
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/c3d24751e2b744077aa54beee9c436fcd995cfde.jpg"/>
-</item>
-<item>
-<title>Linux Networking, Security, and DevOps by Apress</title>
-<link>https://www.humblebundle.com/books/linux-networking-security-and-devops-apress-books</link>
-<guid isPermaLink="false">humble-linuxnetworkingsecurityanddevopsapress_bookbundle</guid>
-<category>books</category>
-<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,274.77 · 22 items · Ends Dec 23, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Foundations of Linux Debugging, Disassembling, and Reversing&lt;/li&gt;&lt;li&gt;DevSecOps and DevOps for Linux: The Foundations&lt;/li&gt;&lt;li&gt;Linux Security Foundations: A Practical Guide to System Processes, Permissions, and Protection&lt;/li&gt;&lt;li&gt;Executable Files for Linux: Under the Hood of ELFs for Flexible and Secure Low-Level Coding&lt;/li&gt;&lt;li&gt;C Programming for System, Network, and Cloud Engineers: Techniques for Processes, Memory, Network Applications, and Linux Namespaces&lt;/li&gt;&lt;li&gt;Practical RHEL AI: Designing, Deploying and Scaling AI Solutions with Red Hat Enterprise Linux&lt;/li&gt;&lt;li&gt;Kubernetes for Absolute Beginners: Getting Familiar with K8s and Container Technologies&lt;/li&gt;&lt;li&gt;Modern Infrastructure Automation: Building Production-Ready Pipelines with Bash, Ansible and Python&lt;/li&gt;&lt;li&gt;Mastering DevSecOps: Secure Software Delivery from Code to Cloud&lt;/li&gt;&lt;li&gt;Beginning Linux SysAdmin: Getting Started with Linux System Administration&lt;/li&gt;&lt;li&gt;Supercomputers for Linux SysAdmins: Managing Modern HPC Clusters and Supercomputers from Software to Hardware&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 11 more&lt;/p&gt;</description>
-<media:content url="https://hb-prd.imgix.net/product-media/743e5e1dc2782435a0fade28d6b35926e3c7af48.jpg" medium="image"/>
-<media:thumbnail url="https://hb-prd.imgix.net/product-media/743e5e1dc2782435a0fade28d6b35926e3c7af48.jpg"/>
 </item>
 <item>
 <title>Humble Software Bundle: 13th Age</title>
