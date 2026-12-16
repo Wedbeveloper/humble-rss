@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
 <title>Humble Bundle: Software</title>
 <link>https://www.humblebundle.com/bundles</link>
 <description>New Humble Bundle bundles (software)</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 23:41:42 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:43:33 +0000</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://Wedbeveloper.github.io/humble-rss/software.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -14,7 +14,9 @@
 <guid isPermaLink="false">humble-horrorandsurvivalgamedevbundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/406378a20f8883966128f4b485ddea2f8e4ad954.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $559.00 · 38 items · Ends Jan 05, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Horror Game UI Kit&lt;/li&gt;&lt;li&gt;Atmospheric LUTs Pack&lt;/li&gt;&lt;li&gt;2D Black&amp;amp;White Game Pack&lt;/li&gt;&lt;li&gt;Horror Low Poly Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;Post Apocalyptic Low Poly Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;War Low Poly Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;Low Poly Modular City Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;Forest Low Poly Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;Low Poly Interior Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;Bonus Coupon - 50% Discount Code&lt;/li&gt;&lt;li&gt;Ambient Soundscapes Pack - Vol.1&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 27 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $559.00 · 38 items · Ends Jan 05, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Horror Game UI Kit&lt;/li&gt;&lt;li&gt;Atmospheric LUTs Pack&lt;/li&gt;&lt;li&gt;2D Black&amp;amp;White Game Pack&lt;/li&gt;&lt;li&gt;Horror Low Poly Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;Post Apocalyptic Low Poly Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;War Low Poly Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;Low Poly Modular City Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;Forest Low Poly Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;Low Poly Interior Pack - Updated 2.0&lt;/li&gt;&lt;li&gt;Bonus Coupon - 50% Discount Code&lt;/li&gt;&lt;li&gt;Ambient Soundscapes Pack - Vol.1&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 27 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/406378a20f8883966128f4b485ddea2f8e4ad954.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/406378a20f8883966128f4b485ddea2f8e4ad954.jpg"/>
 </item>
 <item>
 <title>Christmas Giving: The 3D Worlds Unreal Unity Godot Engine Bundle</title>
@@ -22,7 +24,9 @@
 <guid isPermaLink="false">humble-christmasgiving3dworldsbundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/eb10bdc12af0d93661bda38191a8987560425766.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $1,670.00 · 12 items · Ends Jan 04, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Christmas Decorations Megapack&lt;/li&gt;&lt;li&gt;The Christmas Market&lt;/li&gt;&lt;li&gt;Siege of Ponthus Environment&lt;/li&gt;&lt;li&gt;Frozen Norse Environment&lt;/li&gt;&lt;li&gt;Frozen Harbor Fortress (Unreal Engine)&lt;/li&gt;&lt;li&gt;American Drive | Modular Winter House (Unreal Engine)&lt;/li&gt;&lt;li&gt;Norwegian Winter Island Village Megapack&lt;/li&gt;&lt;li&gt;Modular Stylized Christmas Market (Unreal Engine)&lt;/li&gt;&lt;li&gt;Warm Christmas&lt;/li&gt;&lt;li&gt;Stylized Christmas Town (Unreal Engine)&lt;/li&gt;&lt;li&gt;Stylized Christmas Amusement Park (Unreal Engine)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 1 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,670.00 · 12 items · Ends Jan 04, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Christmas Decorations Megapack&lt;/li&gt;&lt;li&gt;The Christmas Market&lt;/li&gt;&lt;li&gt;Siege of Ponthus Environment&lt;/li&gt;&lt;li&gt;Frozen Norse Environment&lt;/li&gt;&lt;li&gt;Frozen Harbor Fortress (Unreal Engine)&lt;/li&gt;&lt;li&gt;American Drive | Modular Winter House (Unreal Engine)&lt;/li&gt;&lt;li&gt;Norwegian Winter Island Village Megapack&lt;/li&gt;&lt;li&gt;Modular Stylized Christmas Market (Unreal Engine)&lt;/li&gt;&lt;li&gt;Warm Christmas&lt;/li&gt;&lt;li&gt;Stylized Christmas Town (Unreal Engine)&lt;/li&gt;&lt;li&gt;Stylized Christmas Amusement Park (Unreal Engine)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 1 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/eb10bdc12af0d93661bda38191a8987560425766.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/eb10bdc12af0d93661bda38191a8987560425766.jpg"/>
 </item>
 <item>
 <title>Software Developer’s Handy Tools</title>
@@ -30,7 +34,9 @@
 <guid isPermaLink="false">humble-softwaredevelopershandytools_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/d0d783eb5106697cb920c8d7ff7532e1c2bab621.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $4,327.74 · 26 items · Ends Jan 02, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Code Masterclass - The Complete Guide to Agentic Development&lt;/li&gt;&lt;li&gt;MCP Complete Guide – Build and Connect Tools for LLMs&lt;/li&gt;&lt;li&gt;GitOps in Practice with Argo CD and Argo Rollouts - The Complete Guide&lt;/li&gt;&lt;li&gt;Automation with Ansible - Hands-on DevOps&lt;/li&gt;&lt;li&gt;Terraform Masterclass: From Beginner to Advanced&lt;/li&gt;&lt;li&gt;Embedded Build Systems with GNU Tools and Makefiles&lt;/li&gt;&lt;li&gt;Application Security Testing and Debugging&lt;/li&gt;&lt;li&gt;Learn Splunk in 2025 - The Essential Training Guide (V2)&lt;/li&gt;&lt;li&gt;Docker for Developers 2026 - Microservices Project Workshop&lt;/li&gt;&lt;li&gt;Hands-On CI/CD with GitHub Actions - Absolute Practical&lt;/li&gt;&lt;li&gt;Jenkins for Beginners&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 15 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $4,327.74 · 26 items · Ends Jan 02, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Code Masterclass - The Complete Guide to Agentic Development&lt;/li&gt;&lt;li&gt;MCP Complete Guide – Build and Connect Tools for LLMs&lt;/li&gt;&lt;li&gt;GitOps in Practice with Argo CD and Argo Rollouts - The Complete Guide&lt;/li&gt;&lt;li&gt;Automation with Ansible - Hands-on DevOps&lt;/li&gt;&lt;li&gt;Terraform Masterclass: From Beginner to Advanced&lt;/li&gt;&lt;li&gt;Embedded Build Systems with GNU Tools and Makefiles&lt;/li&gt;&lt;li&gt;Application Security Testing and Debugging&lt;/li&gt;&lt;li&gt;Learn Splunk in 2025 - The Essential Training Guide (V2)&lt;/li&gt;&lt;li&gt;Docker for Developers 2026 - Microservices Project Workshop&lt;/li&gt;&lt;li&gt;Hands-On CI/CD with GitHub Actions - Absolute Practical&lt;/li&gt;&lt;li&gt;Jenkins for Beginners&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 15 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/d0d783eb5106697cb920c8d7ff7532e1c2bab621.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/d0d783eb5106697cb920c8d7ff7532e1c2bab621.jpg"/>
 </item>
 <item>
 <title>Santa's Phat Sack of Royalty Free Music &amp; Sounds 2</title>
@@ -38,7 +44,9 @@
 <guid isPermaLink="false">humble-santasphatsackroyaltyfreemusic2_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/13f150ac7cc8ee243f2345a0faff0a475c77a01a.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $2,035.00 · 73 items · Ends Dec 31, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Neural Prime - Sci-Fi Music Collection&lt;/li&gt;&lt;li&gt;Monster Voices - Parasite&lt;/li&gt;&lt;li&gt;Monster Voices - Werebear&lt;/li&gt;&lt;li&gt;Monster Voices - Undead Dragon&lt;/li&gt;&lt;li&gt;Monster Voices - Kraken&lt;/li&gt;&lt;li&gt;Monster Voices - Serpent&lt;/li&gt;&lt;li&gt;Monster Voices - Draugr&lt;/li&gt;&lt;li&gt;Monster Voices - Kobold&lt;/li&gt;&lt;li&gt;Monster Voices - Mimic&lt;/li&gt;&lt;li&gt;Ghostly Whispers Voice Pack&lt;/li&gt;&lt;li&gt;Stocked Shelves - Sim Music Collection&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 62 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $2,035.00 · 73 items · Ends Dec 31, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Neural Prime - Sci-Fi Music Collection&lt;/li&gt;&lt;li&gt;Monster Voices - Parasite&lt;/li&gt;&lt;li&gt;Monster Voices - Werebear&lt;/li&gt;&lt;li&gt;Monster Voices - Undead Dragon&lt;/li&gt;&lt;li&gt;Monster Voices - Kraken&lt;/li&gt;&lt;li&gt;Monster Voices - Serpent&lt;/li&gt;&lt;li&gt;Monster Voices - Draugr&lt;/li&gt;&lt;li&gt;Monster Voices - Kobold&lt;/li&gt;&lt;li&gt;Monster Voices - Mimic&lt;/li&gt;&lt;li&gt;Ghostly Whispers Voice Pack&lt;/li&gt;&lt;li&gt;Stocked Shelves - Sim Music Collection&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 62 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/13f150ac7cc8ee243f2345a0faff0a475c77a01a.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/13f150ac7cc8ee243f2345a0faff0a475c77a01a.jpg"/>
 </item>
 <item>
 <title>Unreal Engine &amp; Unity: World Builder’s Mega Bundle</title>
@@ -46,7 +54,9 @@
 <guid isPermaLink="false">humble-modularworldbuilderbundlehivemind_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/6c122774652f2d872d9f2e473bb5730c6faa3841.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $6,689.38 · 62 items · Ends Dec 31, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Medieval Furniture Props (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Ultimate Animal Bundle (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Modular Wooden Buildings (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Ultimate Horse System (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Everwild: Stylized Nature Megapack (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Ravenhill (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Castle Forge: Modular Medieval Castle (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Rivervale (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Ravenhold: Modular Dark Fantasy Megapack (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Windvale (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Crownfall: Modular Cathedral Megapack (FAB Professional License Key)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 51 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $6,689.38 · 62 items · Ends Dec 31, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Medieval Furniture Props (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Ultimate Animal Bundle (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Modular Wooden Buildings (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Ultimate Horse System (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Everwild: Stylized Nature Megapack (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Ravenhill (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Castle Forge: Modular Medieval Castle (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Rivervale (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Ravenhold: Modular Dark Fantasy Megapack (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Windvale (FAB Professional License Key)&lt;/li&gt;&lt;li&gt;Crownfall: Modular Cathedral Megapack (FAB Professional License Key)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 51 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/6c122774652f2d872d9f2e473bb5730c6faa3841.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/6c122774652f2d872d9f2e473bb5730c6faa3841.jpg"/>
 </item>
 <item>
 <title>Luminar Mega Bundle</title>
@@ -54,7 +64,9 @@
 <guid isPermaLink="false">humble-luminarmegabundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/3a57574b9645ff38e594a51677f1c03b533acceb.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $29.00 · Value: $825.99 · 16 items · Ends Dec 31, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Luminar Desktop + Web + Mobile (lifetime)&lt;/li&gt;&lt;li&gt;Luminar for Mobile: The Essential Guide. Video course by Nikolaj Green&lt;/li&gt;&lt;li&gt;Ethereal Hours Skies. 5 Skies&lt;/li&gt;&lt;li&gt;Tension &amp;amp; Light. 10 Skies&lt;/li&gt;&lt;li&gt;Whisper Skies. 10 Skies&lt;/li&gt;&lt;li&gt;Cubeverse Skies. 5 Skies&lt;/li&gt;&lt;li&gt;Clouds in Paradise. 25 Skies&lt;/li&gt;&lt;li&gt;Luminar Made Easy (2026 Edition). Video Course by Anthony Turnham&lt;/li&gt;&lt;li&gt;The Light Journal. 10 Presets&lt;/li&gt;&lt;li&gt;Scratches. 10 Overlays&lt;/li&gt;&lt;li&gt;Glass Reflections. 10 Overlays&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 5 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $29.00 · Value: $825.99 · 16 items · Ends Dec 31, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Luminar Desktop + Web + Mobile (lifetime)&lt;/li&gt;&lt;li&gt;Luminar for Mobile: The Essential Guide. Video course by Nikolaj Green&lt;/li&gt;&lt;li&gt;Ethereal Hours Skies. 5 Skies&lt;/li&gt;&lt;li&gt;Tension &amp;amp; Light. 10 Skies&lt;/li&gt;&lt;li&gt;Whisper Skies. 10 Skies&lt;/li&gt;&lt;li&gt;Cubeverse Skies. 5 Skies&lt;/li&gt;&lt;li&gt;Clouds in Paradise. 25 Skies&lt;/li&gt;&lt;li&gt;Luminar Made Easy (2026 Edition). Video Course by Anthony Turnham&lt;/li&gt;&lt;li&gt;The Light Journal. 10 Presets&lt;/li&gt;&lt;li&gt;Scratches. 10 Overlays&lt;/li&gt;&lt;li&gt;Glass Reflections. 10 Overlays&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 5 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/3a57574b9645ff38e594a51677f1c03b533acceb.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/3a57574b9645ff38e594a51677f1c03b533acceb.jpg"/>
 </item>
 <item>
 <title>Holiday Encore 2026 Creature and Character Creation Bundle</title>
@@ -62,7 +74,9 @@
 <guid isPermaLink="false">humble-creatureandcharactercreationbundle_holidayencore2026_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/c52f24cd9af05ef163d2381bac048609edbd3fcc.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $1,224.00 · 24 items · Ends Dec 31, 2026 17:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Faceit : Facial Expressions and Performance Capture&lt;/li&gt;&lt;li&gt;Character generator - Access 2 billion combinations of 3D characters&lt;/li&gt;&lt;li&gt;44 TEETH - High Detailed Teeth For Creatures - Blender Assets Library, IMM Zbrush&lt;/li&gt;&lt;li&gt;44 Ears - High Detailed Ears For Creatures - VDM Blender, Zbrush + Bonus&lt;/li&gt;&lt;li&gt;44 Noses - High Detailed Noses For Creatures&lt;/li&gt;&lt;li&gt;44 EYES - High Detailed Eyes For Creatures - VDM Zbursh, VDM Blender&lt;/li&gt;&lt;li&gt;StrandKit | The Hair, Fur &amp;amp; Dynamics Library&lt;/li&gt;&lt;li&gt;Gums Vol 1&lt;/li&gt;&lt;li&gt;Gums Vol 2&lt;/li&gt;&lt;li&gt;Body Type Generator Pro- Smart Anatomy Markers + Shape Keys | Blender 4.X&lt;/li&gt;&lt;li&gt;Base Mesh Mega Pack 3D Models - Human, Anime &amp;amp; Cartoon Animals&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 13 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,224.00 · 24 items · Ends Dec 31, 2026 17:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Faceit : Facial Expressions and Performance Capture&lt;/li&gt;&lt;li&gt;Character generator - Access 2 billion combinations of 3D characters&lt;/li&gt;&lt;li&gt;44 TEETH - High Detailed Teeth For Creatures - Blender Assets Library, IMM Zbrush&lt;/li&gt;&lt;li&gt;44 Ears - High Detailed Ears For Creatures - VDM Blender, Zbrush + Bonus&lt;/li&gt;&lt;li&gt;44 Noses - High Detailed Noses For Creatures&lt;/li&gt;&lt;li&gt;44 EYES - High Detailed Eyes For Creatures - VDM Zbursh, VDM Blender&lt;/li&gt;&lt;li&gt;StrandKit | The Hair, Fur &amp;amp; Dynamics Library&lt;/li&gt;&lt;li&gt;Gums Vol 1&lt;/li&gt;&lt;li&gt;Gums Vol 2&lt;/li&gt;&lt;li&gt;Body Type Generator Pro- Smart Anatomy Markers + Shape Keys | Blender 4.X&lt;/li&gt;&lt;li&gt;Base Mesh Mega Pack 3D Models - Human, Anime &amp;amp; Cartoon Animals&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 13 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/c52f24cd9af05ef163d2381bac048609edbd3fcc.png" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/c52f24cd9af05ef163d2381bac048609edbd3fcc.png"/>
 </item>
 <item>
 <title>Level Up with Python</title>
@@ -70,7 +84,9 @@
 <guid isPermaLink="false">humble-levelupwithpython_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/173f7e8652d6c19e82ef1f5b927dadf11a630038.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $680.00 · 20 items · Ends Dec 30, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Diploma in C++ and Python Programming&lt;/li&gt;&lt;li&gt;Build REST APIs with Python, Django REST Framework: Web API&lt;/li&gt;&lt;li&gt;Graph Theory Algorithms&lt;/li&gt;&lt;li&gt;Python for Data Science &amp;amp; Machine Learning: Zero to Hero&lt;/li&gt;&lt;li&gt;Python for Deep Learning: Build Neural Networks in Python&lt;/li&gt;&lt;li&gt;Python &amp;amp; TensorFlow: Deep Dive into Machine Learning&lt;/li&gt;&lt;li&gt;Natural Language Processing (NLP) with Python&lt;/li&gt;&lt;li&gt;Computer Vision with Python &amp;amp; OpenCV&lt;/li&gt;&lt;li&gt;LangChain in Action: Develop LLM-Powered Applications&lt;/li&gt;&lt;li&gt;Python for OOP: The A-to-Z OOP Python Programming Course&lt;/li&gt;&lt;li&gt;Python GUI Development with Tkinter: Build Pro Desktop Apps!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 9 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $680.00 · 20 items · Ends Dec 30, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Diploma in C++ and Python Programming&lt;/li&gt;&lt;li&gt;Build REST APIs with Python, Django REST Framework: Web API&lt;/li&gt;&lt;li&gt;Graph Theory Algorithms&lt;/li&gt;&lt;li&gt;Python for Data Science &amp;amp; Machine Learning: Zero to Hero&lt;/li&gt;&lt;li&gt;Python for Deep Learning: Build Neural Networks in Python&lt;/li&gt;&lt;li&gt;Python &amp;amp; TensorFlow: Deep Dive into Machine Learning&lt;/li&gt;&lt;li&gt;Natural Language Processing (NLP) with Python&lt;/li&gt;&lt;li&gt;Computer Vision with Python &amp;amp; OpenCV&lt;/li&gt;&lt;li&gt;LangChain in Action: Develop LLM-Powered Applications&lt;/li&gt;&lt;li&gt;Python for OOP: The A-to-Z OOP Python Programming Course&lt;/li&gt;&lt;li&gt;Python GUI Development with Tkinter: Build Pro Desktop Apps!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 9 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/173f7e8652d6c19e82ef1f5b927dadf11a630038.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/173f7e8652d6c19e82ef1f5b927dadf11a630038.jpg"/>
 </item>
 <item>
 <title>The Ultimate Creature Sculpting Bundle for ZBrush &amp; Blender</title>
@@ -78,7 +94,9 @@
 <guid isPermaLink="false">humble-theultimatecreaturesculptingbundleforzbrushandblender_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/e7791698a733ed0f3df80819a6ad3f297f1d81fc.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $410.00 · 26 items · Ends Dec 29, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Zbrush + Blender - Skeleton KitBash Mega Pack&lt;/li&gt;&lt;li&gt;Zbrush + Blender - Undead Creature Kitbash Mega Pack&lt;/li&gt;&lt;li&gt;Zbrush + Blender - Insectoid Creature Kitbash Mega Pack&lt;/li&gt;&lt;li&gt;Zbrush + Blender - Creature Brush Mega Pack&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 20 Dragon Head IMM Brush + OBJ&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 20 Tongues IMM Brush + OBJ&lt;/li&gt;&lt;li&gt;Dragon Head Brush Workflow Tutorial&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 40 Infection and Diseases Brush&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 40 Zombie VDM Brush&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 40 Open Wounds VDM Brush&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 40 Mutant Brush + Alphas&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 15 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $410.00 · 26 items · Ends Dec 29, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Zbrush + Blender - Skeleton KitBash Mega Pack&lt;/li&gt;&lt;li&gt;Zbrush + Blender - Undead Creature Kitbash Mega Pack&lt;/li&gt;&lt;li&gt;Zbrush + Blender - Insectoid Creature Kitbash Mega Pack&lt;/li&gt;&lt;li&gt;Zbrush + Blender - Creature Brush Mega Pack&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 20 Dragon Head IMM Brush + OBJ&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 20 Tongues IMM Brush + OBJ&lt;/li&gt;&lt;li&gt;Dragon Head Brush Workflow Tutorial&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 40 Infection and Diseases Brush&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 40 Zombie VDM Brush&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 40 Open Wounds VDM Brush&lt;/li&gt;&lt;li&gt;Zbrush + Blender - 40 Mutant Brush + Alphas&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 15 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/e7791698a733ed0f3df80819a6ad3f297f1d81fc.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/e7791698a733ed0f3df80819a6ad3f297f1d81fc.jpg"/>
 </item>
 <item>
 <title>Humble Software Bundle: Unity 2026 Mega Bundle</title>
@@ -86,7 +104,9 @@
 <guid isPermaLink="false">humble-unity2026megabundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/bd7c776d23a5462c019dc0bedb4116d9f138c7eb.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $30.00 · Value: $2,413.00 · 40 items · Ends Dec 28, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Toolkit for Discord Social 2027&lt;/li&gt;&lt;li&gt;Elder / Ancient One - Dual Form Character&lt;/li&gt;&lt;li&gt;Warrior / Undead - Dual Form Character&lt;/li&gt;&lt;li&gt;Anti-Cheat Toolkit&lt;/li&gt;&lt;li&gt;Scholar / Demon - Dual Form Character&lt;/li&gt;&lt;li&gt;Maintainer 2 for Teams - Project Cleaner &amp;amp; References Finder&lt;/li&gt;&lt;li&gt;Toolkit for Unity Physics 2027&lt;/li&gt;&lt;li&gt;UX Toolkit 2027&lt;/li&gt;&lt;li&gt;The Cursed Executioner - Hunter&lt;/li&gt;&lt;li&gt;The Cursed Executioner - Huntress&lt;/li&gt;&lt;li&gt;Medieval Adventurer&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 29 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $30.00 · Value: $2,413.00 · 40 items · Ends Dec 28, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Toolkit for Discord Social 2027&lt;/li&gt;&lt;li&gt;Elder / Ancient One - Dual Form Character&lt;/li&gt;&lt;li&gt;Warrior / Undead - Dual Form Character&lt;/li&gt;&lt;li&gt;Anti-Cheat Toolkit&lt;/li&gt;&lt;li&gt;Scholar / Demon - Dual Form Character&lt;/li&gt;&lt;li&gt;Maintainer 2 for Teams - Project Cleaner &amp;amp; References Finder&lt;/li&gt;&lt;li&gt;Toolkit for Unity Physics 2027&lt;/li&gt;&lt;li&gt;UX Toolkit 2027&lt;/li&gt;&lt;li&gt;The Cursed Executioner - Hunter&lt;/li&gt;&lt;li&gt;The Cursed Executioner - Huntress&lt;/li&gt;&lt;li&gt;Medieval Adventurer&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 29 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/bd7c776d23a5462c019dc0bedb4116d9f138c7eb.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/bd7c776d23a5462c019dc0bedb4116d9f138c7eb.jpg"/>
 </item>
 <item>
 <title>Sci-fi Modern &amp; Wasteland Apocalyptic Survivors - 3D Printable Bundle</title>
@@ -94,7 +114,9 @@
 <guid isPermaLink="false">humble-sci-fimodernandwastelandapocolypticsurvivors-3dprintablebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/96ac40313f31a1c0eaf55140636c38a4974509d4.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $1,182.00 · 125 items · Ends Dec 28, 2026 19:00 UTC · Platforms: zip&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;City Block - Ground Floors&lt;/li&gt;&lt;li&gt;City Block - Shop Ground Floors&lt;/li&gt;&lt;li&gt;City Block - Upper Floors&lt;/li&gt;&lt;li&gt;City Block - Upper Floors - Boarded Windows&lt;/li&gt;&lt;li&gt;City Block - Upper Floors - Open Windows&lt;/li&gt;&lt;li&gt;City Block - Flat Roofs&lt;/li&gt;&lt;li&gt;City Block - Angled Roofs&lt;/li&gt;&lt;li&gt;City Block - Ground Floors - Houses / Shops&lt;/li&gt;&lt;li&gt;City Block - Upper Floors - Houses / Shops&lt;/li&gt;&lt;li&gt;Signage Pack - Short Edge&lt;/li&gt;&lt;li&gt;Sofa &amp;amp; TV Stands With Inserts&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 114 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,182.00 · 125 items · Ends Dec 28, 2026 19:00 UTC · Platforms: zip&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;City Block - Ground Floors&lt;/li&gt;&lt;li&gt;City Block - Shop Ground Floors&lt;/li&gt;&lt;li&gt;City Block - Upper Floors&lt;/li&gt;&lt;li&gt;City Block - Upper Floors - Boarded Windows&lt;/li&gt;&lt;li&gt;City Block - Upper Floors - Open Windows&lt;/li&gt;&lt;li&gt;City Block - Flat Roofs&lt;/li&gt;&lt;li&gt;City Block - Angled Roofs&lt;/li&gt;&lt;li&gt;City Block - Ground Floors - Houses / Shops&lt;/li&gt;&lt;li&gt;City Block - Upper Floors - Houses / Shops&lt;/li&gt;&lt;li&gt;Signage Pack - Short Edge&lt;/li&gt;&lt;li&gt;Sofa &amp;amp; TV Stands With Inserts&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 114 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/96ac40313f31a1c0eaf55140636c38a4974509d4.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/96ac40313f31a1c0eaf55140636c38a4974509d4.jpg"/>
 </item>
 <item>
 <title>GameDev Market: Epic RPG Audio Bundle - 40+ hrs of music &amp; 26,000+ SFX</title>
@@ -102,7 +124,9 @@
 <guid isPermaLink="false">humble-gamedevmarketepicrpgaudiobundle40hrsmusic26000sfx_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/5b9150a4cd287d7e3a47587347189fdd9055d446.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $1,955.00 · 42 items · Ends Dec 28, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hero Characters Bundle&lt;/li&gt;&lt;li&gt;Monster, Beast, Dinosaur &amp;amp; Dragon Sound Effects Library&lt;/li&gt;&lt;li&gt;Medieval Fantasy RPG Sound Effects Library&lt;/li&gt;&lt;li&gt;Action Game Sounds Pack&lt;/li&gt;&lt;li&gt;RPG Background Music&lt;/li&gt;&lt;li&gt;Ancient Game&lt;/li&gt;&lt;li&gt;Game Epic Orchestra Collection Music Pack&lt;/li&gt;&lt;li&gt;Game Classical Orchestra Music Pack Vol I&lt;/li&gt;&lt;li&gt;RPG Town Music Vol 1&lt;/li&gt;&lt;li&gt;Apocalyptic Game&lt;/li&gt;&lt;li&gt;Empire Game&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 31 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,955.00 · 42 items · Ends Dec 28, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hero Characters Bundle&lt;/li&gt;&lt;li&gt;Monster, Beast, Dinosaur &amp;amp; Dragon Sound Effects Library&lt;/li&gt;&lt;li&gt;Medieval Fantasy RPG Sound Effects Library&lt;/li&gt;&lt;li&gt;Action Game Sounds Pack&lt;/li&gt;&lt;li&gt;RPG Background Music&lt;/li&gt;&lt;li&gt;Ancient Game&lt;/li&gt;&lt;li&gt;Game Epic Orchestra Collection Music Pack&lt;/li&gt;&lt;li&gt;Game Classical Orchestra Music Pack Vol I&lt;/li&gt;&lt;li&gt;RPG Town Music Vol 1&lt;/li&gt;&lt;li&gt;Apocalyptic Game&lt;/li&gt;&lt;li&gt;Empire Game&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 31 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/5b9150a4cd287d7e3a47587347189fdd9055d446.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/5b9150a4cd287d7e3a47587347189fdd9055d446.jpg"/>
 </item>
 <item>
 <title>End of Year Unreal Engine Bundle</title>
@@ -110,7 +134,9 @@
 <guid isPermaLink="false">humble-endofyearunrealenginebundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/5bdbbd26a277f71428b4bf15faabe2aceb6999cc.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $11,610.00 · 60 items · Ends Dec 26, 2026 03:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Monolith Megastructure&lt;/li&gt;&lt;li&gt;Sun Temple Modular Kit&lt;/li&gt;&lt;li&gt;Modular Legendary Forge&lt;/li&gt;&lt;li&gt;Beach House Modular Kit&lt;/li&gt;&lt;li&gt;Alien Portal&lt;/li&gt;&lt;li&gt;Fantasy Ruins&lt;/li&gt;&lt;li&gt;Runestone Forest&lt;/li&gt;&lt;li&gt;Medieval Fantasy City Kit&lt;/li&gt;&lt;li&gt;Fantasy Portal&lt;/li&gt;&lt;li&gt;Monolith Sanctuary&lt;/li&gt;&lt;li&gt;Sci-Fi Brutalist Palace&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 49 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $11,610.00 · 60 items · Ends Dec 26, 2026 03:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Monolith Megastructure&lt;/li&gt;&lt;li&gt;Sun Temple Modular Kit&lt;/li&gt;&lt;li&gt;Modular Legendary Forge&lt;/li&gt;&lt;li&gt;Beach House Modular Kit&lt;/li&gt;&lt;li&gt;Alien Portal&lt;/li&gt;&lt;li&gt;Fantasy Ruins&lt;/li&gt;&lt;li&gt;Runestone Forest&lt;/li&gt;&lt;li&gt;Medieval Fantasy City Kit&lt;/li&gt;&lt;li&gt;Fantasy Portal&lt;/li&gt;&lt;li&gt;Monolith Sanctuary&lt;/li&gt;&lt;li&gt;Sci-Fi Brutalist Palace&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 49 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/5bdbbd26a277f71428b4bf15faabe2aceb6999cc.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/5bdbbd26a277f71428b4bf15faabe2aceb6999cc.jpg"/>
 </item>
 <item>
 <title>The Ultimate Linux &amp; Programming Bundle</title>
@@ -118,7 +144,9 @@
 <guid isPermaLink="false">humble-theultimatelinuxprogrammingbundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/54d182cb5eddb08799a3b35dfcd2fa2a6bd52dce.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $1,475.00 · 30 items · Ends Dec 25, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Intro to Linux Commands for Real-World Computing&lt;/li&gt;&lt;li&gt;Intro to SQL and Databases with MySQL&lt;/li&gt;&lt;li&gt;CompTIA Linux+ (XK0-006): Prep &amp;amp; Pass&lt;/li&gt;&lt;li&gt;10 Practice Exams for CompTIA Linux+ (XK0-006)&lt;/li&gt;&lt;li&gt;CompTIA Security+ (SY0-701): Prep &amp;amp; Pass&lt;/li&gt;&lt;li&gt;10 Practice Exams for CompTIA Security+ (SY0-701)&lt;/li&gt;&lt;li&gt;Learn Rust Programming for Beginners&lt;/li&gt;&lt;li&gt;Practical Rust - CLI Tools with Clap and Indicatif&lt;/li&gt;&lt;li&gt;Data Structures with Rust&lt;/li&gt;&lt;li&gt;Rust Parallel Computing Project – Image Processor&lt;/li&gt;&lt;li&gt;Rust Web App Project – Real-Time Video Broadcasting&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 19 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,475.00 · 30 items · Ends Dec 25, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Intro to Linux Commands for Real-World Computing&lt;/li&gt;&lt;li&gt;Intro to SQL and Databases with MySQL&lt;/li&gt;&lt;li&gt;CompTIA Linux+ (XK0-006): Prep &amp;amp; Pass&lt;/li&gt;&lt;li&gt;10 Practice Exams for CompTIA Linux+ (XK0-006)&lt;/li&gt;&lt;li&gt;CompTIA Security+ (SY0-701): Prep &amp;amp; Pass&lt;/li&gt;&lt;li&gt;10 Practice Exams for CompTIA Security+ (SY0-701)&lt;/li&gt;&lt;li&gt;Learn Rust Programming for Beginners&lt;/li&gt;&lt;li&gt;Practical Rust - CLI Tools with Clap and Indicatif&lt;/li&gt;&lt;li&gt;Data Structures with Rust&lt;/li&gt;&lt;li&gt;Rust Parallel Computing Project – Image Processor&lt;/li&gt;&lt;li&gt;Rust Web App Project – Real-Time Video Broadcasting&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 19 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/54d182cb5eddb08799a3b35dfcd2fa2a6bd52dce.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/54d182cb5eddb08799a3b35dfcd2fa2a6bd52dce.jpg"/>
 </item>
 <item>
 <title>Humble Software Bundle: The Card and Board Game Designer Bundle</title>
@@ -126,7 +154,9 @@
 <guid isPermaLink="false">humble-thecardandboardgamedesignerbundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/ac2c330ccca82d396af92bf4ef131a50c7297a2a.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $652.00 · 3 items · Ends Dec 25, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Studio Team Unlimited 1-Year Access&lt;/li&gt;&lt;li&gt;Indie Team 1-Year Access&lt;/li&gt;&lt;li&gt;Solo Maker 1-Year Access&lt;/li&gt;&lt;/ul&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $652.00 · 3 items · Ends Dec 25, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Studio Team Unlimited 1-Year Access&lt;/li&gt;&lt;li&gt;Indie Team 1-Year Access&lt;/li&gt;&lt;li&gt;Solo Maker 1-Year Access&lt;/li&gt;&lt;/ul&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/ac2c330ccca82d396af92bf4ef131a50c7297a2a.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/ac2c330ccca82d396af92bf4ef131a50c7297a2a.jpg"/>
 </item>
 <item>
 <title>Unity Game Systems Bundle</title>
@@ -134,7 +164,9 @@
 <guid isPermaLink="false">humble-unitygamesystemsbundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/3435fc1818257cc68b6adac3bd1db89b02e2a0a2.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $25.00 · Value: $1,293.00 · 11 items · Ends Dec 24, 2026 19:00 UTC · Platforms: other&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Unity Game Feel Course&lt;/li&gt;&lt;li&gt;From Blender to Unity&lt;/li&gt;&lt;li&gt;Unity UI Toolkit Fundamentals&lt;/li&gt;&lt;li&gt;Unity Turn Based Strategy Course&lt;/li&gt;&lt;li&gt;Level Design Fundamentals Course&lt;/li&gt;&lt;li&gt;Unity Card Battler&lt;/li&gt;&lt;li&gt;Unity Character Controller&lt;/li&gt;&lt;li&gt;Complete Unity 3D C# Developer Course&lt;/li&gt;&lt;li&gt;Unity 2.5D Turn-Based RPG&lt;/li&gt;&lt;li&gt;Programming Design Patterns For Unity Course&lt;/li&gt;&lt;li&gt;Unity Real Time Strategy Course&lt;/li&gt;&lt;/ul&gt;</description>
+<description>&lt;p&gt;Full bundle: $25.00 · Value: $1,293.00 · 11 items · Ends Dec 24, 2026 19:00 UTC · Platforms: other&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Unity Game Feel Course&lt;/li&gt;&lt;li&gt;From Blender to Unity&lt;/li&gt;&lt;li&gt;Unity UI Toolkit Fundamentals&lt;/li&gt;&lt;li&gt;Unity Turn Based Strategy Course&lt;/li&gt;&lt;li&gt;Level Design Fundamentals Course&lt;/li&gt;&lt;li&gt;Unity Card Battler&lt;/li&gt;&lt;li&gt;Unity Character Controller&lt;/li&gt;&lt;li&gt;Complete Unity 3D C# Developer Course&lt;/li&gt;&lt;li&gt;Unity 2.5D Turn-Based RPG&lt;/li&gt;&lt;li&gt;Programming Design Patterns For Unity Course&lt;/li&gt;&lt;li&gt;Unity Real Time Strategy Course&lt;/li&gt;&lt;/ul&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/3435fc1818257cc68b6adac3bd1db89b02e2a0a2.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/3435fc1818257cc68b6adac3bd1db89b02e2a0a2.jpg"/>
 </item>
 <item>
 <title>Gigantic Game Audio Bundle - Access 300,000 Premium Music and Sound Effects</title>
@@ -142,7 +174,9 @@
 <guid isPermaLink="false">humble-ultimategameaudiobundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/f76c5f2f6c8c6d0d8751c2029ac88e084963016f.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $6,581.00 · 125 items · Ends Dec 24, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Acoustic Rock&lt;/li&gt;&lt;li&gt;Active Aura&lt;/li&gt;&lt;li&gt;Adrenaline Rush&lt;/li&gt;&lt;li&gt;Adventure Awaits&lt;/li&gt;&lt;li&gt;Africa &amp;amp; Jungles&lt;/li&gt;&lt;li&gt;Analog Content Toolkit&lt;/li&gt;&lt;li&gt;Animals: Flock of Birds&lt;/li&gt;&lt;li&gt;Animals: Huge Mammals&lt;/li&gt;&lt;li&gt;Animals: Reptiles&lt;/li&gt;&lt;li&gt;Animals: Small Mammals&lt;/li&gt;&lt;li&gt;Atmospheric Burn&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 114 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $6,581.00 · 125 items · Ends Dec 24, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Acoustic Rock&lt;/li&gt;&lt;li&gt;Active Aura&lt;/li&gt;&lt;li&gt;Adrenaline Rush&lt;/li&gt;&lt;li&gt;Adventure Awaits&lt;/li&gt;&lt;li&gt;Africa &amp;amp; Jungles&lt;/li&gt;&lt;li&gt;Analog Content Toolkit&lt;/li&gt;&lt;li&gt;Animals: Flock of Birds&lt;/li&gt;&lt;li&gt;Animals: Huge Mammals&lt;/li&gt;&lt;li&gt;Animals: Reptiles&lt;/li&gt;&lt;li&gt;Animals: Small Mammals&lt;/li&gt;&lt;li&gt;Atmospheric Burn&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 114 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/f76c5f2f6c8c6d0d8751c2029ac88e084963016f.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/f76c5f2f6c8c6d0d8751c2029ac88e084963016f.jpg"/>
 </item>
 <item>
 <title>Blender Game Art Mega Bundle</title>
@@ -150,7 +184,9 @@
 <guid isPermaLink="false">humble-blendergameartmegabundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/5f6997ae414109e152109ffeb57342d88ac27edb.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $1,538.00 · 19 items · Ends Dec 24, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Blender Animation &amp;amp; Rigging Course&lt;/li&gt;&lt;li&gt;Create Anime Characters In Blender Course&lt;/li&gt;&lt;li&gt;Blender Low Poly Characters Course&lt;/li&gt;&lt;li&gt;Hard Surface Modelling in Blender Course&lt;/li&gt;&lt;li&gt;Blender Grease Pencil Course&lt;/li&gt;&lt;li&gt;Blender Visual Effects Course&lt;/li&gt;&lt;li&gt;Blender Simulation Nodes Course&lt;/li&gt;&lt;li&gt;Blender Product Commercials Course&lt;/li&gt;&lt;li&gt;Blender Texture Painting Course&lt;/li&gt;&lt;li&gt;Blender Sculpting Brushes Course&lt;/li&gt;&lt;li&gt;Blender Alpha Brush Pack: Rock and Stone&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 8 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,538.00 · 19 items · Ends Dec 24, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Blender Animation &amp;amp; Rigging Course&lt;/li&gt;&lt;li&gt;Create Anime Characters In Blender Course&lt;/li&gt;&lt;li&gt;Blender Low Poly Characters Course&lt;/li&gt;&lt;li&gt;Hard Surface Modelling in Blender Course&lt;/li&gt;&lt;li&gt;Blender Grease Pencil Course&lt;/li&gt;&lt;li&gt;Blender Visual Effects Course&lt;/li&gt;&lt;li&gt;Blender Simulation Nodes Course&lt;/li&gt;&lt;li&gt;Blender Product Commercials Course&lt;/li&gt;&lt;li&gt;Blender Texture Painting Course&lt;/li&gt;&lt;li&gt;Blender Sculpting Brushes Course&lt;/li&gt;&lt;li&gt;Blender Alpha Brush Pack: Rock and Stone&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 8 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/5f6997ae414109e152109ffeb57342d88ac27edb.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/5f6997ae414109e152109ffeb57342d88ac27edb.jpg"/>
 </item>
 <item>
 <title>Visually Impressive Tools for AAA Games Bundle</title>
@@ -158,7 +194,9 @@
 <guid isPermaLink="false">humble-visuallyimpressivetoolsforaaagamesbundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/809a2ac6e8eead4471ceab2bdd3902201989d58a.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $650.95 · 15 items · Ends Dec 23, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Skybox Plus&lt;/li&gt;&lt;li&gt;Digits FX&lt;/li&gt;&lt;li&gt;Transitions Plus&lt;/li&gt;&lt;li&gt;Split Screen Pro&lt;/li&gt;&lt;li&gt;Juicy Actions&lt;/li&gt;&lt;li&gt;Game Modules 4&lt;/li&gt;&lt;li&gt;Northstar Navigation&lt;/li&gt;&lt;li&gt;Spider Character Spiders Pack - Fantasy RPG&lt;/li&gt;&lt;li&gt;Medieval Fantasy Town Village Environment for RPG FPS&lt;/li&gt;&lt;li&gt;Trails FX&lt;/li&gt;&lt;li&gt;Scene Pilot Pro&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 4 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $650.95 · 15 items · Ends Dec 23, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Skybox Plus&lt;/li&gt;&lt;li&gt;Digits FX&lt;/li&gt;&lt;li&gt;Transitions Plus&lt;/li&gt;&lt;li&gt;Split Screen Pro&lt;/li&gt;&lt;li&gt;Juicy Actions&lt;/li&gt;&lt;li&gt;Game Modules 4&lt;/li&gt;&lt;li&gt;Northstar Navigation&lt;/li&gt;&lt;li&gt;Spider Character Spiders Pack - Fantasy RPG&lt;/li&gt;&lt;li&gt;Medieval Fantasy Town Village Environment for RPG FPS&lt;/li&gt;&lt;li&gt;Trails FX&lt;/li&gt;&lt;li&gt;Scene Pilot Pro&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 4 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/809a2ac6e8eead4471ceab2bdd3902201989d58a.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/809a2ac6e8eead4471ceab2bdd3902201989d58a.jpg"/>
 </item>
 <item>
 <title>C++ Career Toolkit: From First Code to Coding Interviews</title>
@@ -166,7 +204,9 @@
 <guid isPermaLink="false">humble-cpluspluscareertoolkitfromfirstcodetocodinginterviews_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/1c6e32a31e8977fe1e00396c20354a004339e75b.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $12.00 · Value: $2,447.00 · 20 items · Ends Dec 23, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Modern C++ Templates In Depth&lt;/li&gt;&lt;li&gt;C++ Lambda Expressions - From C++98 to C++23&lt;/li&gt;&lt;li&gt;Practical Guide to Mastering C++ Smart Pointers - Part 01&lt;/li&gt;&lt;li&gt;Practical Guide to Mastering C++ Smart Pointers - Part 02&lt;/li&gt;&lt;li&gt;LEETCODE In C++ - Top 100 Coding Interview Problems&lt;/li&gt;&lt;li&gt;Reverse Engineering: Create Your Own GUI CrackMe using C++&lt;/li&gt;&lt;li&gt;Advanced C++ Template Metaprogramming for Embedded Systems&lt;/li&gt;&lt;li&gt;Advanced Embedded Object-Oriented Programming in C++&lt;/li&gt;&lt;li&gt;C++ Code Profiling in Visual Studio&lt;/li&gt;&lt;li&gt;The Complete C++ Developer Course&lt;/li&gt;&lt;li&gt;Address Sanitizer with Visual Studio&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 9 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $12.00 · Value: $2,447.00 · 20 items · Ends Dec 23, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Modern C++ Templates In Depth&lt;/li&gt;&lt;li&gt;C++ Lambda Expressions - From C++98 to C++23&lt;/li&gt;&lt;li&gt;Practical Guide to Mastering C++ Smart Pointers - Part 01&lt;/li&gt;&lt;li&gt;Practical Guide to Mastering C++ Smart Pointers - Part 02&lt;/li&gt;&lt;li&gt;LEETCODE In C++ - Top 100 Coding Interview Problems&lt;/li&gt;&lt;li&gt;Reverse Engineering: Create Your Own GUI CrackMe using C++&lt;/li&gt;&lt;li&gt;Advanced C++ Template Metaprogramming for Embedded Systems&lt;/li&gt;&lt;li&gt;Advanced Embedded Object-Oriented Programming in C++&lt;/li&gt;&lt;li&gt;C++ Code Profiling in Visual Studio&lt;/li&gt;&lt;li&gt;The Complete C++ Developer Course&lt;/li&gt;&lt;li&gt;Address Sanitizer with Visual Studio&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 9 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/1c6e32a31e8977fe1e00396c20354a004339e75b.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/1c6e32a31e8977fe1e00396c20354a004339e75b.jpg"/>
 </item>
 <item>
 <title>Level Up Your Linux Skills</title>
@@ -174,7 +214,9 @@
 <guid isPermaLink="false">humble-levelupyourlinuxskills_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/b3f04e0526d4fd4c98f391f3b8637080e2a03ef0.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $3,648.76 · 24 items · Ends Dec 18, 2026 21:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Linux Foundation Certified System Administrator (LFCS)&lt;/li&gt;&lt;li&gt;CompTIA Linux+ (XK0-006) - The Total Course&lt;/li&gt;&lt;li&gt;Red Hat Training and Certification - RHEL 9 (RH134)&lt;/li&gt;&lt;li&gt;Red Hat Ansible Automation Training – RHEL 9 (RH294)&lt;/li&gt;&lt;li&gt;Kubernetes and Cloud Native Associate (KCNA) with Practice Exams&lt;/li&gt;&lt;li&gt;Docker and Kubernetes Masterclass: From Beginner to Advanced&lt;/li&gt;&lt;li&gt;Linux Essentials for Pentesting &amp;amp; Bug Bounty Hunting (2026)&lt;/li&gt;&lt;li&gt;Reverse Engineering Masterclass: IDA, Ghidra, Linux &amp;amp; x86_64&lt;/li&gt;&lt;li&gt;System Administration Automation with AI - Smart Scripting for Modern IT Professionals&lt;/li&gt;&lt;li&gt;The Ultimate Linux Bootcamp for DevOps SRE &amp;amp; Cloud Engineers&lt;/li&gt;&lt;li&gt;Start with AlmaLinux - Your Free Path to Enterprise-Level Linux&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 13 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $3,648.76 · 24 items · Ends Dec 18, 2026 21:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Linux Foundation Certified System Administrator (LFCS)&lt;/li&gt;&lt;li&gt;CompTIA Linux+ (XK0-006) - The Total Course&lt;/li&gt;&lt;li&gt;Red Hat Training and Certification - RHEL 9 (RH134)&lt;/li&gt;&lt;li&gt;Red Hat Ansible Automation Training – RHEL 9 (RH294)&lt;/li&gt;&lt;li&gt;Kubernetes and Cloud Native Associate (KCNA) with Practice Exams&lt;/li&gt;&lt;li&gt;Docker and Kubernetes Masterclass: From Beginner to Advanced&lt;/li&gt;&lt;li&gt;Linux Essentials for Pentesting &amp;amp; Bug Bounty Hunting (2026)&lt;/li&gt;&lt;li&gt;Reverse Engineering Masterclass: IDA, Ghidra, Linux &amp;amp; x86_64&lt;/li&gt;&lt;li&gt;System Administration Automation with AI - Smart Scripting for Modern IT Professionals&lt;/li&gt;&lt;li&gt;The Ultimate Linux Bootcamp for DevOps SRE &amp;amp; Cloud Engineers&lt;/li&gt;&lt;li&gt;Start with AlmaLinux - Your Free Path to Enterprise-Level Linux&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 13 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/b3f04e0526d4fd4c98f391f3b8637080e2a03ef0.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/b3f04e0526d4fd4c98f391f3b8637080e2a03ef0.jpg"/>
 </item>
 <item>
 <title>The Massive 3D Environment &amp; Game Development Collection</title>
@@ -182,7 +224,9 @@
 <guid isPermaLink="false">humble-massive3denvironmentgamedevelopmentcollection_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/d193c0d6d83883a93e89fd45821f7b576184c5f0.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $3,554.00 · 42 items · Ends Dec 18, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Big Mansion&lt;/li&gt;&lt;li&gt;Alleyways of Baghdad | Middle East City Environment&lt;/li&gt;&lt;li&gt;Cairo Street | Modular Egypt Old Town Environment&lt;/li&gt;&lt;li&gt;Medieval Church &amp;amp; Graveyard Environment&lt;/li&gt;&lt;li&gt;Asian Street Environment&lt;/li&gt;&lt;li&gt;Notre Dame Cathedral Environment&lt;/li&gt;&lt;li&gt;Romanesque Medieval Church Environment&lt;/li&gt;&lt;li&gt;Tire Repair Shop Environment with 4 Driveable Cars&lt;/li&gt;&lt;li&gt;Auto Repair Garage&lt;/li&gt;&lt;li&gt;Border Checkpoint &amp;amp; Cliffside Roads Pack&lt;/li&gt;&lt;li&gt;Eastern European City Block Environment&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 31 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $3,554.00 · 42 items · Ends Dec 18, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Big Mansion&lt;/li&gt;&lt;li&gt;Alleyways of Baghdad | Middle East City Environment&lt;/li&gt;&lt;li&gt;Cairo Street | Modular Egypt Old Town Environment&lt;/li&gt;&lt;li&gt;Medieval Church &amp;amp; Graveyard Environment&lt;/li&gt;&lt;li&gt;Asian Street Environment&lt;/li&gt;&lt;li&gt;Notre Dame Cathedral Environment&lt;/li&gt;&lt;li&gt;Romanesque Medieval Church Environment&lt;/li&gt;&lt;li&gt;Tire Repair Shop Environment with 4 Driveable Cars&lt;/li&gt;&lt;li&gt;Auto Repair Garage&lt;/li&gt;&lt;li&gt;Border Checkpoint &amp;amp; Cliffside Roads Pack&lt;/li&gt;&lt;li&gt;Eastern European City Block Environment&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 31 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/d193c0d6d83883a93e89fd45821f7b576184c5f0.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/d193c0d6d83883a93e89fd45821f7b576184c5f0.jpg"/>
 </item>
 <item>
 <title>The Complete n8n and Automation Bundle</title>
@@ -190,7 +234,9 @@
 <guid isPermaLink="false">humble-completen8nandautomationbundle_softwarebundle_holidayencore2026bundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/5c925ee2caff9f9bd149fcc1cf6b7cfff4213b87.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $15.00 · Value: $2,449.00 · 49 items · Ends Dec 18, 2026 17:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Build AI Agents with LLMs in n8n&lt;/li&gt;&lt;li&gt;Lead Generation Automation with n8n + AI&lt;/li&gt;&lt;li&gt;Automate Social Media &amp;amp; Content Pipelines with n8n&lt;/li&gt;&lt;li&gt;Email Marketing Automation Beyond Mailchimp Using n8n&lt;/li&gt;&lt;li&gt;Automating Database Workflows with n8n &amp;amp; SQL&lt;/li&gt;&lt;li&gt;Automating Tally Reconciliation with n8n +AI&lt;/li&gt;&lt;li&gt;Automating Gmail Workflows with n8n &amp;amp; AI&lt;/li&gt;&lt;li&gt;Build n8n Custom Nodes with TypeScript&lt;/li&gt;&lt;li&gt;n8n Automation for Absolute Beginners&lt;/li&gt;&lt;li&gt;AI Customer Support Agent - n8n Workflow&lt;/li&gt;&lt;li&gt;Evaluate Candidates, Flag and Report with Python - n8n Workflow&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 38 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $15.00 · Value: $2,449.00 · 49 items · Ends Dec 18, 2026 17:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Build AI Agents with LLMs in n8n&lt;/li&gt;&lt;li&gt;Lead Generation Automation with n8n + AI&lt;/li&gt;&lt;li&gt;Automate Social Media &amp;amp; Content Pipelines with n8n&lt;/li&gt;&lt;li&gt;Email Marketing Automation Beyond Mailchimp Using n8n&lt;/li&gt;&lt;li&gt;Automating Database Workflows with n8n &amp;amp; SQL&lt;/li&gt;&lt;li&gt;Automating Tally Reconciliation with n8n +AI&lt;/li&gt;&lt;li&gt;Automating Gmail Workflows with n8n &amp;amp; AI&lt;/li&gt;&lt;li&gt;Build n8n Custom Nodes with TypeScript&lt;/li&gt;&lt;li&gt;n8n Automation for Absolute Beginners&lt;/li&gt;&lt;li&gt;AI Customer Support Agent - n8n Workflow&lt;/li&gt;&lt;li&gt;Evaluate Candidates, Flag and Report with Python - n8n Workflow&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 38 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/5c925ee2caff9f9bd149fcc1cf6b7cfff4213b87.png" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/5c925ee2caff9f9bd149fcc1cf6b7cfff4213b87.png"/>
 </item>
 <item>
 <title>Epic Game SFX &amp; Music Bundle</title>
@@ -198,7 +244,9 @@
 <guid isPermaLink="false">humble-epicgamesfxandmusicbundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/a0745c8ecaf227fd13083c2ac2c8c7584228f3ea.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $15.00 · Value: $1,509.00 · 42 items · Ends Dec 17, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;BONUS: INTERNET TRENDS - MUSIC LOOPS BUNDLE&lt;/li&gt;&lt;li&gt;VOICES - MONSTERS &amp;amp; ENEMIES VOLUME 2&lt;/li&gt;&lt;li&gt;VOICES - MONSTERS &amp;amp; ENEMIES VOLUME 1&lt;/li&gt;&lt;li&gt;VOICES - MALE CHARACTER VOLUME 2&lt;/li&gt;&lt;li&gt;VOICES - MALE CHARACTER VOLUME 1&lt;/li&gt;&lt;li&gt;VOICES - FEMALE CHARACTER VOLUME 3&lt;/li&gt;&lt;li&gt;VOICES - FEMALE CHARACTER VOLUME 2&lt;/li&gt;&lt;li&gt;VOICES - FEMALE CHARACTER VOLUME 1&lt;/li&gt;&lt;li&gt;UI &amp;amp; HUD VOLUME 2&lt;/li&gt;&lt;li&gt;UI &amp;amp; HUD VOLUME 1&lt;/li&gt;&lt;li&gt;STATUS SFX VOLUME 2&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 31 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $15.00 · Value: $1,509.00 · 42 items · Ends Dec 17, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;BONUS: INTERNET TRENDS - MUSIC LOOPS BUNDLE&lt;/li&gt;&lt;li&gt;VOICES - MONSTERS &amp;amp; ENEMIES VOLUME 2&lt;/li&gt;&lt;li&gt;VOICES - MONSTERS &amp;amp; ENEMIES VOLUME 1&lt;/li&gt;&lt;li&gt;VOICES - MALE CHARACTER VOLUME 2&lt;/li&gt;&lt;li&gt;VOICES - MALE CHARACTER VOLUME 1&lt;/li&gt;&lt;li&gt;VOICES - FEMALE CHARACTER VOLUME 3&lt;/li&gt;&lt;li&gt;VOICES - FEMALE CHARACTER VOLUME 2&lt;/li&gt;&lt;li&gt;VOICES - FEMALE CHARACTER VOLUME 1&lt;/li&gt;&lt;li&gt;UI &amp;amp; HUD VOLUME 2&lt;/li&gt;&lt;li&gt;UI &amp;amp; HUD VOLUME 1&lt;/li&gt;&lt;li&gt;STATUS SFX VOLUME 2&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 31 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/a0745c8ecaf227fd13083c2ac2c8c7584228f3ea.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/a0745c8ecaf227fd13083c2ac2c8c7584228f3ea.jpg"/>
 </item>
 <item>
 <title>3D Artist Tools, Assets and Brushes Mega Bundle</title>
@@ -206,7 +254,9 @@
 <guid isPermaLink="false">humble-3dartisttoolsassetsandbrushesmegabundle_holidayencore2026_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/f039acab3be2812e2f0e686059ed2b5e8f38e66a.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $20.00 · Value: $2,745.00 · 67 items · Ends Dec 17, 2026 17:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hard-Surface Kitbash Vol.8 - Hooks &amp;amp; Buckles&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.9 - Robot Heads&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.10 - Hands &amp;amp; Feet&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.11 - Seats&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.12 - Hatches &amp;amp; Covers&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.13 - Crates &amp;amp; Cases&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.14 - Connections &amp;amp; Joints&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.15 - Hull &amp;amp; Armor&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.16 - Attachable Crates&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.17 - Panels&lt;/li&gt;&lt;li&gt;Bags &amp;amp; Pouches Collection&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 56 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $20.00 · Value: $2,745.00 · 67 items · Ends Dec 17, 2026 17:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hard-Surface Kitbash Vol.8 - Hooks &amp;amp; Buckles&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.9 - Robot Heads&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.10 - Hands &amp;amp; Feet&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.11 - Seats&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.12 - Hatches &amp;amp; Covers&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.13 - Crates &amp;amp; Cases&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.14 - Connections &amp;amp; Joints&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.15 - Hull &amp;amp; Armor&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.16 - Attachable Crates&lt;/li&gt;&lt;li&gt;Hard-Surface Kitbash Vol.17 - Panels&lt;/li&gt;&lt;li&gt;Bags &amp;amp; Pouches Collection&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 56 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/f039acab3be2812e2f0e686059ed2b5e8f38e66a.png" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/f039acab3be2812e2f0e686059ed2b5e8f38e66a.png"/>
 </item>
 <item>
 <title>Epic Royalty-Free Music Master Collection</title>
@@ -214,7 +264,9 @@
 <guid isPermaLink="false">humble-epicrfmusicmastercollection_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/53680a7b4be837f2ac3ba208e5db3784ce3ab776.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $1,500.00 · 30 items · Ends Dec 16, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Atmospheric Explorer&lt;/li&gt;&lt;li&gt;Epic Adventure&lt;/li&gt;&lt;li&gt;Sci-Fi Action&lt;/li&gt;&lt;li&gt;World Adventure&lt;/li&gt;&lt;li&gt;Horror Atmosphere&lt;/li&gt;&lt;li&gt;Powerful Percussion&lt;/li&gt;&lt;li&gt;Cinematic Action vol 01&lt;/li&gt;&lt;li&gt;Emotional Drama vol 01&lt;/li&gt;&lt;li&gt;Epic Action&lt;/li&gt;&lt;li&gt;Uplifting Emotion&lt;/li&gt;&lt;li&gt;Uplifting Energy&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 19 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $1,500.00 · 30 items · Ends Dec 16, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Atmospheric Explorer&lt;/li&gt;&lt;li&gt;Epic Adventure&lt;/li&gt;&lt;li&gt;Sci-Fi Action&lt;/li&gt;&lt;li&gt;World Adventure&lt;/li&gt;&lt;li&gt;Horror Atmosphere&lt;/li&gt;&lt;li&gt;Powerful Percussion&lt;/li&gt;&lt;li&gt;Cinematic Action vol 01&lt;/li&gt;&lt;li&gt;Emotional Drama vol 01&lt;/li&gt;&lt;li&gt;Epic Action&lt;/li&gt;&lt;li&gt;Uplifting Emotion&lt;/li&gt;&lt;li&gt;Uplifting Energy&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 19 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/53680a7b4be837f2ac3ba208e5db3784ce3ab776.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/53680a7b4be837f2ac3ba208e5db3784ce3ab776.jpg"/>
 </item>
 <item>
 <title>Digital Art &amp; Coloring Collection</title>
@@ -222,7 +274,9 @@
 <guid isPermaLink="false">humble-digitalartandcoloringcollection_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/14e294911021f29ff8c00661e0b36eaa9ae2d0a0.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $5.00 · Value: $332.77 · 24 items · Ends Dec 16, 2026 19:00 UTC · Platforms: pdf, zip, other&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ArtRage Vitae&lt;/li&gt;&lt;li&gt;Coloring Artbook - Cute foxes&lt;/li&gt;&lt;li&gt;Coloring Artbook - floral ornaments&lt;/li&gt;&lt;li&gt;Coloring Artbook - Stained Glass monsters&lt;/li&gt;&lt;li&gt;Coloring Artbook - Stained Glass of people&lt;/li&gt;&lt;li&gt;Coloring Artbook - Graceful mandalas&lt;/li&gt;&lt;li&gt;Coloring Artbook - Futuristic robots&lt;/li&gt;&lt;li&gt;Coloring Artbook - landscapes - nature&lt;/li&gt;&lt;li&gt;Coloring Artbook - Cars and motorcycles&lt;/li&gt;&lt;li&gt;Coloring Artbook - Mystical masks&lt;/li&gt;&lt;li&gt;Coloring Artbook - Heart shaped mandalas&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 13 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $332.77 · 24 items · Ends Dec 16, 2026 19:00 UTC · Platforms: pdf, zip, other&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ArtRage Vitae&lt;/li&gt;&lt;li&gt;Coloring Artbook - Cute foxes&lt;/li&gt;&lt;li&gt;Coloring Artbook - floral ornaments&lt;/li&gt;&lt;li&gt;Coloring Artbook - Stained Glass monsters&lt;/li&gt;&lt;li&gt;Coloring Artbook - Stained Glass of people&lt;/li&gt;&lt;li&gt;Coloring Artbook - Graceful mandalas&lt;/li&gt;&lt;li&gt;Coloring Artbook - Futuristic robots&lt;/li&gt;&lt;li&gt;Coloring Artbook - landscapes - nature&lt;/li&gt;&lt;li&gt;Coloring Artbook - Cars and motorcycles&lt;/li&gt;&lt;li&gt;Coloring Artbook - Mystical masks&lt;/li&gt;&lt;li&gt;Coloring Artbook - Heart shaped mandalas&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 13 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/14e294911021f29ff8c00661e0b36eaa9ae2d0a0.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/14e294911021f29ff8c00661e0b36eaa9ae2d0a0.jpg"/>
 </item>
 <item>
 <title>Dark District Flash Bundle</title>
@@ -230,7 +284,9 @@
 <guid isPermaLink="false">humble-darkdistrictflashbundle_softwarebundle</guid>
 <category>software</category>
 <pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://hb-prd.imgix.net/product-media/85aa826db109acdf36c882b7b457a7fbcf39acb5.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Full bundle: $30.00 · Value: $1,175.00 · 17 items · Ends Dec 16, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Neighborhood Shops&lt;/li&gt;&lt;li&gt;Dark Fantasy&lt;/li&gt;&lt;li&gt;Highways&lt;/li&gt;&lt;li&gt;Secret Lab&lt;/li&gt;&lt;li&gt;Neighborhood Shops Materials&lt;/li&gt;&lt;li&gt;Dark Fantasy Materials&lt;/li&gt;&lt;li&gt;Highways Materials&lt;/li&gt;&lt;li&gt;Secret Lab Materials&lt;/li&gt;&lt;li&gt;Steel District&lt;/li&gt;&lt;li&gt;Spareships Armada - Scout&lt;/li&gt;&lt;li&gt;Spareships Armada - Battle Cruiser&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 6 more&lt;/p&gt;</description>
+<description>&lt;p&gt;Full bundle: $30.00 · Value: $1,175.00 · 17 items · Ends Dec 16, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Neighborhood Shops&lt;/li&gt;&lt;li&gt;Dark Fantasy&lt;/li&gt;&lt;li&gt;Highways&lt;/li&gt;&lt;li&gt;Secret Lab&lt;/li&gt;&lt;li&gt;Neighborhood Shops Materials&lt;/li&gt;&lt;li&gt;Dark Fantasy Materials&lt;/li&gt;&lt;li&gt;Highways Materials&lt;/li&gt;&lt;li&gt;Secret Lab Materials&lt;/li&gt;&lt;li&gt;Steel District&lt;/li&gt;&lt;li&gt;Spareships Armada - Scout&lt;/li&gt;&lt;li&gt;Spareships Armada - Battle Cruiser&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 6 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/85aa826db109acdf36c882b7b457a7fbcf39acb5.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/85aa826db109acdf36c882b7b457a7fbcf39acb5.jpg"/>
 </item>
 </channel>
 </rss>
