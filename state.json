@@ -29,8 +29,8 @@
   },
   "astragoncybermondaysimfest_bundle": {
    "category": "games",
-   "description": "<p>Full bundle: $10.00 \u00b7 Value: $448.00 \u00b7 18 items \u00b7 Ends Dec 22, 2026 05:00 UTC</p><p>Includes:</p><ul><li>Firefighting Simulator: Ignite</li><li>Storage Hunter Simulator</li><li>Police Simulator: Patrol Officers: Gold Edition</li><li>Construction Simulator: Gold Edition</li><li>Bus Simulator 21 Next Stop - Gold Edition</li><li>Railroads Online</li><li>Seafarer: The Ship Sim</li><li>Rangers Path: National Park Simulator</li><li>Tram Simulator Urban Transit</li><li>Underground Garage</li><li>ABRISS - build to destroy</li></ul><p>\u2026and 7 more</p>",
-   "end_date": "2026-12-22T05:00:00.000Z",
+   "description": "<p>Full bundle: $10.00 \u00b7 Value: $448.00 \u00b7 18 items \u00b7 Ends Dec 29, 2026 05:00 UTC</p><p>Includes:</p><ul><li>Firefighting Simulator: Ignite</li><li>Storage Hunter Simulator</li><li>Police Simulator: Patrol Officers: Gold Edition</li><li>Construction Simulator: Gold Edition</li><li>Bus Simulator 21 Next Stop - Gold Edition</li><li>Railroads Online</li><li>Seafarer: The Ship Sim</li><li>Rangers Path: National Park Simulator</li><li>Tram Simulator Urban Transit</li><li>Underground Garage</li><li>ABRISS - build to destroy</li></ul><p>\u2026and 7 more</p>",
+   "end_date": "2026-12-29T05:00:00.000Z",
    "first_seen": "2026-12-15T23:41:42+00:00",
    "image": "https://hb-prd.imgix.net/product-media/5ce579ab0442de86653aa95d9fb814f6282f973b.jpg",
    "link": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest",
@@ -387,6 +387,15 @@
    "link": "https://www.humblebundle.com/software/gamedev-market-epic-rpg-audio-bundle-40-hrs-music-26000-sfx-software",
    "title": "GameDev Market: Epic RPG Audio Bundle - 40+ hrs of music & 26,000+ SFX"
   },
+  "handheldverifiedcollection_bundle": {
+   "category": "games",
+   "description": "<p>Full bundle: $9.99 \u00b7 Value: $79.96 \u00b7 7 items \u00b7 Ends Jan 09, 2027 05:00 UTC</p><p>Includes:</p><ul><li>Little Rocket Lab</li><li>Battle Suit Aces</li><li>Lethal Honor - Order of the Apocalypse</li><li>Squirreled Away</li><li>Legacy of Kain\u2122 Soul Reaver 1&amp;2 Remastered</li><li>Shardpunk</li><li>Kamikaze Lassplanes</li></ul>",
+   "end_date": "2027-01-09T05:00:00.000Z",
+   "first_seen": "2026-12-19T00:26:23+00:00",
+   "image": "https://hb-prd.imgix.net/product-media/7003ca16b82b8147b0b8dd0e11d0da2a31c7ffe9.jpg",
+   "link": "https://www.humblebundle.com/games/handheld-verified-collection",
+   "title": "Handheld Verified Collection"
+  },
   "holidaymojotheultimatejoerlansdalecollectionbytachyonandpandipress_bookbundle": {
    "category": "books",
    "description": "<p>Full bundle: $18.00 \u00b7 Value: $179.00 \u00b7 21 items \u00b7 Ends Jan 05, 2027 19:00 UTC</p><p>Includes:</p><ul><li>A FINE DARK LINE</li><li>ALL THE EARTH, THROWN TO THE SKY</li><li>BUBBA AND THE COSMIC BLOOD-SUCKERS</li><li>BY BIZARRE HANDS</li><li>FENDER LIZARDS</li><li>FREEZER BURN</li><li>HIGH COTTON</li><li>HYENAS / A BONE DEAD SADNESS</li><li>JANE GOES NORTH</li><li>SHOOTING STAR</li><li>SOMETHING LUMBER THIS WAY COMES</li></ul><p>\u2026and 10 more</p>",
@@ -593,6 +602,15 @@
    "image": "https://hb-prd.imgix.net/product-media/d2172ca74714c7b9d3a715f9989549287d671fb6.jpg",
    "link": "https://www.humblebundle.com/books/seanan-mcguire-wayward-children-and-more-tor-books",
    "title": "Humble Book Bundle: Seanan McGuire's Wayward Children and More! by TOR Books"
+  },
+  "shooters": {
+   "category": "games",
+   "description": "<p>Full bundle: $5.00 \u00b7 Value: $154.89 \u00b7 21 items \u00b7 Ends Jan 09, 2027 05:00 UTC</p><p>Includes:</p><ul><li>Void Reaver</li><li>Arcadium - Space Odyssey</li><li>Project Hunt</li><li>SPORTAL</li><li>Men of War II</li><li>No Plan B: Tactical Planning</li><li>Only Lead Can Stop Them</li><li>Enlisted - USA Starter Pack</li><li>Wings of Prey: Special Edition</li><li>Hot Brass</li><li>War Thunder - US Starter Pack</li></ul><p>\u2026and 10 more</p>",
+   "end_date": "2027-01-09T05:00:00.000Z",
+   "first_seen": "2026-12-19T00:26:23+00:00",
+   "image": "https://hb-prd.imgix.net/product-media/69cef5a2ed599e9126f704200085a05ab5ff091b.jpg",
+   "link": "https://www.humblebundle.com/games/shoot-for-team-rubicon",
+   "title": "Shoot for Team Rubicon"
   },
   "skullforgestudiosmultiversestlbundle_softwarebundle": {
    "category": "software",
