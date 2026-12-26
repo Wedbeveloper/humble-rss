@@ -5,7 +5,7 @@
 <link>https://www.humblebundle.com/bundles</link>
 <description>New Humble Bundle bundles (books)</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 01:17:41 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:07:21 +0000</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://Wedbeveloper.github.io/humble-rss/books.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -149,6 +149,16 @@
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/75c3cf72105e2a280f40c33a7ab3aef422ea0d2f.jpg"/>
 </item>
 <item>
+<title>Modern Data Engineering Masterclass by Packt</title>
+<link>https://www.humblebundle.com/books/modern-data-engineering-masterclass-by-packt-books</link>
+<guid isPermaLink="false">humble-moderndataengineeringmasterclassbypackt_bookbundle</guid>
+<category>books</category>
+<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
+<description>&lt;p&gt;Full bundle: $25.00 · Value: $815.00 · 21 items · Ends Dec 31, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Data Quality Management with AI&lt;/li&gt;&lt;li&gt;Linux for Data Engineers&lt;/li&gt;&lt;li&gt;Data Strategy for LLMs&lt;/li&gt;&lt;li&gt;Data Architecture for Data Engineers&lt;/li&gt;&lt;li&gt;Serverless ETL and Analytics with AWS Glue&lt;/li&gt;&lt;li&gt;Building Trusted Data Platforms with Azure Databricks and GenAI&lt;/li&gt;&lt;li&gt;Snowflake Cookbook&lt;/li&gt;&lt;li&gt;Data Engineering with Azure Databricks&lt;/li&gt;&lt;li&gt;Engineering Lakehouses with Open Table Formats&lt;/li&gt;&lt;li&gt;The Definitive Guide to Microsoft Fabric&lt;/li&gt;&lt;li&gt;Managing Data as a Product&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 10 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/9cc0d2d196a8934c3fff65e410891736222d4735.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/9cc0d2d196a8934c3fff65e410891736222d4735.jpg"/>
+</item>
+<item>
 <title>Dracula Dossier</title>
 <link>https://www.humblebundle.com/books/dracula-dossier-books</link>
 <guid isPermaLink="false">humble-draculadossier_bookbundle</guid>
@@ -177,6 +187,16 @@
 <description>&lt;p&gt;Full bundle: $18.00 · Value: $768.00 · 20 items · Ends Dec 30, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Become an Effective Software Engineering Manager&lt;/li&gt;&lt;li&gt;Agile Retrospectives, Second Edition&lt;/li&gt;&lt;li&gt;A Scrum Book&lt;/li&gt;&lt;li&gt;The Agile Samurai&lt;/li&gt;&lt;li&gt;Liftoff, Second Edition&lt;/li&gt;&lt;li&gt;The Nature of Software Development&lt;/li&gt;&lt;li&gt;Become a Great Engineering Leader&lt;/li&gt;&lt;li&gt;Lean from the Trenches&lt;/li&gt;&lt;li&gt;Program Management for Open Source Projects&lt;/li&gt;&lt;li&gt;Real-World Kanban Second Edition&lt;/li&gt;&lt;li&gt;Software Estimation Without Guessing&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 9 more&lt;/p&gt;</description>
 <media:content url="https://hb-prd.imgix.net/product-media/d54268e66e1be65c2463248f52cfaa485731afb6.jpg" medium="image"/>
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/d54268e66e1be65c2463248f52cfaa485731afb6.jpg"/>
+</item>
+<item>
+<title>The Complete Dune RPG Digital Megabundle Encore</title>
+<link>https://www.humblebundle.com/books/complete-dune-rpg-digital-megabundle-encore-books</link>
+<guid isPermaLink="false">humble-completedunerpgdigitalmegabundleencore_bookbundle</guid>
+<category>books</category>
+<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $280.00 · 17 items · Ends Dec 30, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Dune: Masters of Dune (PDF)&lt;/li&gt;&lt;li&gt;Dune: The Great Game: Houses of the Landsraad (PDF)&lt;/li&gt;&lt;li&gt;Dune: Power And Pawns: The Emperors Court (PDF)&lt;/li&gt;&lt;li&gt;Dune: Fall Of The Imperium PDF&lt;/li&gt;&lt;li&gt;Dune: Fatal Journey (PDF)&lt;/li&gt;&lt;li&gt;Dune: Kernels Of Doubt (PDF)&lt;/li&gt;&lt;li&gt;Dune: Time Becomes a Narrow Door (PDF)&lt;/li&gt;&lt;li&gt;Dune: Sand and Dust (PDF)&lt;/li&gt;&lt;li&gt;Dune: Gamemaster&amp;#x27;s Toolkit (PDF)&lt;/li&gt;&lt;li&gt;Dune: Desert Flower (PDF)&lt;/li&gt;&lt;li&gt;Dune: Coriolis Storm (PDF)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 6 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/50f82c601efe9add51eee96d411b7a8b257baabe.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/50f82c601efe9add51eee96d411b7a8b257baabe.jpg"/>
 </item>
 <item>
 <title>Humble Software Bundle: 13th Age</title>
@@ -259,16 +279,6 @@
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/365506865d9d37170c899f6d311c0e1747f7eaba.jpg"/>
 </item>
 <item>
-<title>The Complete Dune RPG Digital Megabundle Encore</title>
-<link>https://www.humblebundle.com/books/complete-dune-rpg-digital-megabundle-encore-books</link>
-<guid isPermaLink="false">humble-completedunerpgdigitalmegabundleencore_bookbundle</guid>
-<category>books</category>
-<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;Full bundle: $5.00 · Value: $280.00 · 17 items · Ends Dec 25, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Dune: Masters of Dune (PDF)&lt;/li&gt;&lt;li&gt;Dune: The Great Game: Houses of the Landsraad (PDF)&lt;/li&gt;&lt;li&gt;Dune: Power And Pawns: The Emperors Court (PDF)&lt;/li&gt;&lt;li&gt;Dune: Fall Of The Imperium PDF&lt;/li&gt;&lt;li&gt;Dune: Fatal Journey (PDF)&lt;/li&gt;&lt;li&gt;Dune: Kernels Of Doubt (PDF)&lt;/li&gt;&lt;li&gt;Dune: Time Becomes a Narrow Door (PDF)&lt;/li&gt;&lt;li&gt;Dune: Sand and Dust (PDF)&lt;/li&gt;&lt;li&gt;Dune: Gamemaster&amp;#x27;s Toolkit (PDF)&lt;/li&gt;&lt;li&gt;Dune: Desert Flower (PDF)&lt;/li&gt;&lt;li&gt;Dune: Coriolis Storm (PDF)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 6 more&lt;/p&gt;</description>
-<media:content url="https://hb-prd.imgix.net/product-media/50f82c601efe9add51eee96d411b7a8b257baabe.jpg" medium="image"/>
-<media:thumbnail url="https://hb-prd.imgix.net/product-media/50f82c601efe9add51eee96d411b7a8b257baabe.jpg"/>
-</item>
-<item>
 <title>PAX Unplugged Tabletop Role-Playing Games Showcase</title>
 <link>https://www.humblebundle.com/books/pax-unplugged-tabletop-role-playing-games-showcase</link>
 <guid isPermaLink="false">humble-paxunpluggedtabletoproleplayinggamesshowcase_bookbundle</guid>
@@ -277,16 +287,6 @@
 <description>&lt;p&gt;Full bundle: $25.00 · Value: $381.00 · 22 items · Ends Dec 24, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Malleus Monstrorum&lt;/li&gt;&lt;li&gt;Vast Grimm Crew Member Manual&lt;/li&gt;&lt;li&gt;Vast Grimm Netwürk Operator Manual&lt;/li&gt;&lt;li&gt;Invincible - Superhero Roleplaying Core Rules&lt;/li&gt;&lt;li&gt;Dragon Slayers&lt;/li&gt;&lt;li&gt;DragonMech Core Rulebook (D&amp;amp;D 3E)&lt;/li&gt;&lt;li&gt;Liminal Grimoire&lt;/li&gt;&lt;li&gt;Transformers Roleplaying Game Core Book&lt;/li&gt;&lt;li&gt;Grand Grimoire of Cthulhu Mythos Magic&lt;/li&gt;&lt;li&gt;A Grimm Outlook- Adventure&lt;/li&gt;&lt;li&gt;Dragonbane Arkand - City of Waves and Flames&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 11 more&lt;/p&gt;</description>
 <media:content url="https://hb-prd.imgix.net/product-media/696cd48a236c720389de35a4c02f651a55b3b167.jpg" medium="image"/>
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/696cd48a236c720389de35a4c02f651a55b3b167.jpg"/>
-</item>
-<item>
-<title>Modern Data Engineering Masterclass by Packt</title>
-<link>https://www.humblebundle.com/books/modern-data-engineering-masterclass-by-packt-books</link>
-<guid isPermaLink="false">humble-moderndataengineeringmasterclassbypackt_bookbundle</guid>
-<category>books</category>
-<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;Full bundle: $25.00 · Value: $815.00 · 21 items · Ends Dec 24, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Data Quality Management with AI&lt;/li&gt;&lt;li&gt;Linux for Data Engineers&lt;/li&gt;&lt;li&gt;Data Strategy for LLMs&lt;/li&gt;&lt;li&gt;Data Architecture for Data Engineers&lt;/li&gt;&lt;li&gt;Serverless ETL and Analytics with AWS Glue&lt;/li&gt;&lt;li&gt;Building Trusted Data Platforms with Azure Databricks and GenAI&lt;/li&gt;&lt;li&gt;Snowflake Cookbook&lt;/li&gt;&lt;li&gt;Data Engineering with Azure Databricks&lt;/li&gt;&lt;li&gt;Engineering Lakehouses with Open Table Formats&lt;/li&gt;&lt;li&gt;The Definitive Guide to Microsoft Fabric&lt;/li&gt;&lt;li&gt;Managing Data as a Product&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 10 more&lt;/p&gt;</description>
-<media:content url="https://hb-prd.imgix.net/product-media/9cc0d2d196a8934c3fff65e410891736222d4735.jpg" medium="image"/>
-<media:thumbnail url="https://hb-prd.imgix.net/product-media/9cc0d2d196a8934c3fff65e410891736222d4735.jpg"/>
 </item>
 <item>
 <title>Humble Comics Bundle: European Comics Showcase by Ablaze and NBM</title>
