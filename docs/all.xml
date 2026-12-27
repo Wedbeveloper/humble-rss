@@ -5,9 +5,19 @@
 <link>https://www.humblebundle.com/bundles</link>
 <description>New Humble Bundle bundles (all bundles)</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 21:43:51 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 19:41:31 +0000</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://Wedbeveloper.github.io/humble-rss/all.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Humble Book Bundle: A Bundle of Nostalgia: Choose Your Own Adventure! by Open Road</title>
+<link>https://www.humblebundle.com/books/a-bundle-of-nostalgia-choose-your-own-adventure-by-open-road-bundle</link>
+<guid isPermaLink="false">humble-abundleofnostalgiachooseyourownadventurebyopenroad_bookbundle</guid>
+<category>books</category>
+<pubDate>Sun, 27 Dec 2026 19:41:31 +0000</pubDate>
+<description>&lt;p&gt;Full bundle: $10.00 · Value: $595.00 · 42 items · Ends Jan 17, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;At the Mountains of Madness&lt;/li&gt;&lt;li&gt;Choose Your Own Adventure Spies: Harry Houdini&lt;/li&gt;&lt;li&gt;Choose Your Own Adventure Spies: James Armistead Lafayette&lt;/li&gt;&lt;li&gt;Choose Your Own Adventure Spies: Josephine Baker&lt;/li&gt;&lt;li&gt;Choose Your Own Adventure Spies: Mary Bowser&lt;/li&gt;&lt;li&gt;Choose Your Own Adventure Spies: Mata Hari&lt;/li&gt;&lt;li&gt;Choose Your Own Adventure Spies: Noor Inayat Khan&lt;/li&gt;&lt;li&gt;Choose Your Own Adventure Spies: Spy for Cleopatra&lt;/li&gt;&lt;li&gt;Cryptid Chronicles: Mothman&lt;/li&gt;&lt;li&gt;Eighth Grade Witch&lt;/li&gt;&lt;li&gt;Escape&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 31 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/e670fe0ddaa23e04e4d22a24179bcd202908ef3a.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/e670fe0ddaa23e04e4d22a24179bcd202908ef3a.jpg"/>
+</item>
 <item>
 <title>Humble Book Bundle: Upgrade Your Human Skills for the New Year! by Berrett-Koehler</title>
 <link>https://www.humblebundle.com/books/upgrade-your-human-skills-for-the-new-year-berrett-koehler-books</link>
@@ -997,16 +1007,6 @@
 <description>&lt;p&gt;Full bundle: $10.00 · Value: $233.83 · 17 items · Ends Dec 21, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ElfQuest: Stargazer&amp;#x27;s Hunt Volume 1&lt;/li&gt;&lt;li&gt;ElfQuest: Stargazer&amp;#x27;s Hunt Volume 2&lt;/li&gt;&lt;li&gt;ElfQuest: The Final Quest Volume 2&lt;/li&gt;&lt;li&gt;ElfQuest: The Final Quest Volume 3&lt;/li&gt;&lt;li&gt;ElfQuest: The Final Quest Volume 4&lt;/li&gt;&lt;li&gt;The Complete ElfQuest Volume 2&lt;/li&gt;&lt;li&gt;The Complete ElfQuest Volume 3&lt;/li&gt;&lt;li&gt;The Complete ElfQuest Volume 4&lt;/li&gt;&lt;li&gt;The Complete ElfQuest Volume 5&lt;/li&gt;&lt;li&gt;The Complete ElfQuest Volume 6&lt;/li&gt;&lt;li&gt;The Complete ElfQuest Volume 7&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 6 more&lt;/p&gt;</description>
 <media:content url="https://hb-prd.imgix.net/product-media/04cdfd4b61d03ddd2be2475c1c5081529bd10673.jpg" medium="image"/>
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/04cdfd4b61d03ddd2be2475c1c5081529bd10673.jpg"/>
-</item>
-<item>
-<title>The Ultimate Solo Software Developer by Manning</title>
-<link>https://www.humblebundle.com/books/the-ultimate-solo-software-developer-manning-books-bookbundle</link>
-<guid isPermaLink="false">humble-theultimatesolosoftwaredeveloperbymanning_bookbundle</guid>
-<category>books</category>
-<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;Full bundle: $10.00 · Value: $1,663.66 · 34 items · Ends Dec 21, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Build a Large Language Model (From Scratch)&lt;/li&gt;&lt;li&gt;Grokking Algorithms, 2E&lt;/li&gt;&lt;li&gt;Microservices Patterns&lt;/li&gt;&lt;li&gt;Learn PowerShell in a Month of Lunches, Fourth Edition&lt;/li&gt;&lt;li&gt;Kubernetes in Action, Second Edition&lt;/li&gt;&lt;li&gt;Build Applications with Local AI Models on a Mac&lt;/li&gt;&lt;li&gt;Grokking AI Applications&lt;/li&gt;&lt;li&gt;Build an AI Agent (From Scratch)&lt;/li&gt;&lt;li&gt;Deep Learning with Python, Third Edition&lt;/li&gt;&lt;li&gt;Coding with AI&lt;/li&gt;&lt;li&gt;Software Security for Developers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 23 more&lt;/p&gt;</description>
-<media:content url="https://hb-prd.imgix.net/product-media/8838bdcdc8682d8133cfcd9bf1aa8082a8db8f6a.jpg" medium="image"/>
-<media:thumbnail url="https://hb-prd.imgix.net/product-media/8838bdcdc8682d8133cfcd9bf1aa8082a8db8f6a.jpg"/>
 </item>
 </channel>
 </rss>
