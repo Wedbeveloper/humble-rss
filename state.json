@@ -92,8 +92,8 @@
   },
   "awardnominationbundle2026_bundle": {
    "category": "games",
-   "description": "<p>Full bundle: $10.00 \u00b7 Value: $302.85 \u00b7 8 items \u00b7 Ends Dec 26, 2026 05:00 UTC</p><p>Includes:</p><ul><li>Humankind Definitive Edition</li><li>A Space for the Unbound</li><li>Citizen Sleeper</li><li>Viewfinder</li><li>Scorn</li><li>Tchia</li><li>Disco Elysium - The Final Cut</li><li>Before Your Eyes Deluxe</li></ul>",
-   "end_date": "2026-12-26T05:00:00.000Z",
+   "description": "<p>Full bundle: $10.00 \u00b7 Value: $302.85 \u00b7 8 items \u00b7 Ends Jan 05, 2027 05:00 UTC</p><p>Includes:</p><ul><li>Humankind Definitive Edition</li><li>A Space for the Unbound</li><li>Citizen Sleeper</li><li>Viewfinder</li><li>Scorn</li><li>Tchia</li><li>Disco Elysium - The Final Cut</li><li>Before Your Eyes Deluxe</li></ul>",
+   "end_date": "2027-01-05T05:00:00.000Z",
    "first_seen": "2026-12-15T23:41:42+00:00",
    "image": "https://hb-prd.imgix.net/product-media/6c57bf6da98cde8c4c98d1b05e08b97e883660a5.jpg",
    "link": "https://www.humblebundle.com/games/award-nomination-bundle-2026",
@@ -305,6 +305,15 @@
    "image": "https://hb-prd.imgix.net/product-media/c52f24cd9af05ef163d2381bac048609edbd3fcc.png",
    "link": "https://www.humblebundle.com/software/creature-and-character-creation-bundle-software-holidayevent",
    "title": "Holiday Encore 2026 Creature and Character Creation Bundle"
+  },
+  "cybersecurityethicalhacking_bookbundle": {
+   "category": "books",
+   "description": "<p>Full bundle: $5.00 \u00b7 Value: $1,359.61 \u00b7 39 items \u00b7 Ends Jan 18, 2027 19:00 UTC</p><p>Includes:</p><ul><li>Advanced Threat Hunting Using MITRE ATT&amp;CK</li><li>Agentic AI and MCP Security</li><li>AI-Powered Cybersecurity and SOC Automation</li><li>Android and iOS Mobile App Security Testing</li><li>Cloud Penetration Testing in AWS and Azure Security Labs</li><li>CompTIA Security+ SY0-801 (V8) Complete Study Guide</li><li>Cybersecurity GRC, Risk Assessment and Management</li><li>Docker and Kubernetes Security</li><li>Generative AI Red Teaming Through Adversarial Testing and Model Evaluations</li><li>Identity Security and Zero Trust Built on MFA, Passkeys and Privileged Access</li><li>Incident Response and Ransomware Recovery</li></ul><p>\u2026and 28 more</p>",
+   "end_date": "2027-01-18T19:00:00.000Z",
+   "first_seen": "2026-12-28T22:22:17+00:00",
+   "image": "https://hb-prd.imgix.net/product-media/e5afaf8af0286f512e0f652cbb0d34e93119856c.jpg",
+   "link": "https://www.humblebundle.com/books/cybersecurity-ethical-hacking-royal-open-college-books",
+   "title": "Humble Tech Book Bundle: Cybersecurity and Ethical Hacking by Royal Open College UK"
   },
   "darkdistrictflashbundle_softwarebundle": {
    "category": "software",

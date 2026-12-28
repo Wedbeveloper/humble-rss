@@ -5,7 +5,7 @@
 <link>https://www.humblebundle.com/bundles</link>
 <description>New Humble Bundle bundles (games)</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 01:07:21 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 22:22:17 +0000</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://Wedbeveloper.github.io/humble-rss/games.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -129,6 +129,16 @@
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/776088e47315ae59ebf82c364e3ea7bfcd9c5a1b.jpg"/>
 </item>
 <item>
+<title>Award Nomination Bundle 2026</title>
+<link>https://www.humblebundle.com/games/award-nomination-bundle-2026</link>
+<guid isPermaLink="false">humble-awardnominationbundle2026_bundle</guid>
+<category>games</category>
+<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
+<description>&lt;p&gt;Full bundle: $10.00 · Value: $302.85 · 8 items · Ends Jan 05, 2027 05:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Humankind Definitive Edition&lt;/li&gt;&lt;li&gt;A Space for the Unbound&lt;/li&gt;&lt;li&gt;Citizen Sleeper&lt;/li&gt;&lt;li&gt;Viewfinder&lt;/li&gt;&lt;li&gt;Scorn&lt;/li&gt;&lt;li&gt;Tchia&lt;/li&gt;&lt;li&gt;Disco Elysium - The Final Cut&lt;/li&gt;&lt;li&gt;Before Your Eyes Deluxe&lt;/li&gt;&lt;/ul&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/6c57bf6da98cde8c4c98d1b05e08b97e883660a5.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/6c57bf6da98cde8c4c98d1b05e08b97e883660a5.jpg"/>
+</item>
+<item>
 <title>Full Throttle Racing Bundle</title>
 <link>https://www.humblebundle.com/games/fullthrottleracingbundle-bundle</link>
 <guid isPermaLink="false">humble-fullthrottleracingbundle_bundle</guid>
@@ -227,16 +237,6 @@
 <description>&lt;p&gt;Full bundle: $6.00 · Value: $107.00 · 8 items · Ends Dec 26, 2026 05:00 UTC · Platforms: windows&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Magical Delicacy&lt;/li&gt;&lt;li&gt;Flock&lt;/li&gt;&lt;li&gt;Gemporium: A Cute Mining Sim&lt;/li&gt;&lt;li&gt;Tall Trails&lt;/li&gt;&lt;li&gt;ODDADA&lt;/li&gt;&lt;li&gt;A Short Hike&lt;/li&gt;&lt;li&gt;Station to Station&lt;/li&gt;&lt;li&gt;The Shape of Things&lt;/li&gt;&lt;/ul&gt;</description>
 <media:content url="https://hb-prd.imgix.net/product-media/f737d89c252738bbd3b4d3454451a9a43aca2db1.jpg" medium="image"/>
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/f737d89c252738bbd3b4d3454451a9a43aca2db1.jpg"/>
-</item>
-<item>
-<title>Award Nomination Bundle 2026</title>
-<link>https://www.humblebundle.com/games/award-nomination-bundle-2026</link>
-<guid isPermaLink="false">humble-awardnominationbundle2026_bundle</guid>
-<category>games</category>
-<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;Full bundle: $10.00 · Value: $302.85 · 8 items · Ends Dec 26, 2026 05:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Humankind Definitive Edition&lt;/li&gt;&lt;li&gt;A Space for the Unbound&lt;/li&gt;&lt;li&gt;Citizen Sleeper&lt;/li&gt;&lt;li&gt;Viewfinder&lt;/li&gt;&lt;li&gt;Scorn&lt;/li&gt;&lt;li&gt;Tchia&lt;/li&gt;&lt;li&gt;Disco Elysium - The Final Cut&lt;/li&gt;&lt;li&gt;Before Your Eyes Deluxe&lt;/li&gt;&lt;/ul&gt;</description>
-<media:content url="https://hb-prd.imgix.net/product-media/6c57bf6da98cde8c4c98d1b05e08b97e883660a5.jpg" medium="image"/>
-<media:thumbnail url="https://hb-prd.imgix.net/product-media/6c57bf6da98cde8c4c98d1b05e08b97e883660a5.jpg"/>
 </item>
 <item>
 <title>Humble 15th Anniversary - Survival of the Fittest</title>
