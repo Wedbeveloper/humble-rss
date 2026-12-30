@@ -407,8 +407,8 @@
   },
   "endofyearunrealenginebundle_softwarebundle": {
    "category": "software",
-   "description": "<p>Full bundle: $5.00 \u00b7 Value: $11,610.00 \u00b7 60 items \u00b7 Ends Dec 26, 2026 03:00 UTC</p><p>Includes:</p><ul><li>Monolith Megastructure</li><li>Sun Temple Modular Kit</li><li>Modular Legendary Forge</li><li>Beach House Modular Kit</li><li>Alien Portal</li><li>Fantasy Ruins</li><li>Runestone Forest</li><li>Medieval Fantasy City Kit</li><li>Fantasy Portal</li><li>Monolith Sanctuary</li><li>Sci-Fi Brutalist Palace</li></ul><p>\u2026and 49 more</p>",
-   "end_date": "2026-12-26T03:00:00.000Z",
+   "description": "<p>Full bundle: $5.00 \u00b7 Value: $11,610.00 \u00b7 60 items \u00b7 Ends Jan 01, 2027 03:00 UTC</p><p>Includes:</p><ul><li>Monolith Megastructure</li><li>Sun Temple Modular Kit</li><li>Modular Legendary Forge</li><li>Beach House Modular Kit</li><li>Alien Portal</li><li>Fantasy Ruins</li><li>Runestone Forest</li><li>Medieval Fantasy City Kit</li><li>Fantasy Portal</li><li>Monolith Sanctuary</li><li>Sci-Fi Brutalist Palace</li></ul><p>\u2026and 49 more</p>",
+   "end_date": "2027-01-01T03:00:00.000Z",
    "first_seen": "2026-12-15T23:41:42+00:00",
    "image": "https://hb-prd.imgix.net/product-media/5bdbbd26a277f71428b4bf15faabe2aceb6999cc.jpg",
    "link": "https://www.humblebundle.com/software/endofyear-unrealenginebundle-softwarebundle",
@@ -440,6 +440,15 @@
    "image": "https://hb-prd.imgix.net/product-media/53680a7b4be837f2ac3ba208e5db3784ce3ab776.jpg",
    "link": "https://www.humblebundle.com/software/epic-rf-music-master-collection-softwarebundle",
    "title": "Epic Royalty-Free Music Master Collection"
+  },
+  "escapeenthusiastbundle_bundle": {
+   "category": "games",
+   "description": "<p>Full bundle: $9.99 \u00b7 Value: $56.90 \u00b7 12 items \u00b7 Ends Jan 21, 2027 05:00 UTC \u00b7 Platforms: windows, mac, linux</p><p>Includes:</p><ul><li>Escape First Alchemist</li><li>Curious Cases</li><li>Escape 2088</li><li>Escape First 3</li><li>Escape First 2</li><li>Escape First</li><li>The Experiment: Escape Room</li><li>Tales of Escape</li><li>Tales of Escape - Cold As Ice</li><li>Tales of Escape - Illusion</li><li>Tales of Escape - Sleepy Hollow</li></ul><p>\u2026and 1 more</p>",
+   "end_date": "2027-01-21T05:00:00.000Z",
+   "first_seen": "2026-12-30T21:17:58+00:00",
+   "image": "https://hb-prd.imgix.net/product-media/d2dfa6df7322423c6d71cce838312614d3b5554d.jpg",
+   "link": "https://www.humblebundle.com/games/escape-enthusiast-bundle",
+   "title": "Escape Enthusiast Bundle"
   },
   "essentialhardcasecrimecollection_bookbundle": {
    "category": "books",
@@ -513,6 +522,15 @@
    "link": "https://www.humblebundle.com/books/gluten-free-baking-and-cooking-for-everyone-by-macmillan-and-open-road-media",
    "title": "Humble Book Bundle: Gluten-Free Baking & Cooking for Everyone by Macmillan and Open Road Media"
   },
+  "goldstarloadout_bundle": {
+   "category": "games",
+   "description": "<p>Full bundle: $12.00 \u00b7 Value: $61.91 \u00b7 12 items \u00b7 Ends Jan 21, 2027 05:00 UTC</p><p>Includes:</p><ul><li>Moros Protocol</li><li>Fobia - St. Dinfna Hotel</li><li>Wildgate: Renegade Edition</li><li>ANEURISM IV</li><li>Empyrion - Galactic Survival</li><li>Holy Shoot</li><li>DeadCore: Redux</li><li>Blue Wyrm</li><li>DEAD TRASH</li><li>Reverend</li><li>BLOOD MALL: Retaped</li></ul><p>\u2026and 1 more</p>",
+   "end_date": "2027-01-21T05:00:00.000Z",
+   "first_seen": "2026-12-30T21:17:58+00:00",
+   "image": "https://hb-prd.imgix.net/product-media/bb8890cda2f8c6a3e82ea6dcc14570a5a43fe93e.jpg",
+   "link": "https://www.humblebundle.com/games/gold-star-loadout",
+   "title": "Gold Star Loadout"
+  },
   "handheldverifiedcollection_bundle": {
    "category": "games",
    "description": "<p>Full bundle: $9.99 \u00b7 Value: $79.96 \u00b7 7 items \u00b7 Ends Jan 09, 2027 05:00 UTC</p><p>Includes:</p><ul><li>Little Rocket Lab</li><li>Battle Suit Aces</li><li>Lethal Honor - Order of the Apocalypse</li><li>Squirreled Away</li><li>Legacy of Kain\u2122 Soul Reaver 1&amp;2 Remastered</li><li>Shardpunk</li><li>Kamikaze Lassplanes</li></ul>",
@@ -548,6 +566,15 @@
    "image": "https://hb-prd.imgix.net/product-media/86164e26af9a629bff17c0150d7a7c09877d98c6.jpg",
    "link": "https://www.humblebundle.com/games/indie-metroidvania-mayhem",
    "title": "Indie Metroidvania Mayhem"
+  },
+  "kalypsotycoons_tropico6completeandfriends": {
+   "category": "games",
+   "description": "<p>Full bundle: $15.00 \u00b7 Value: $420.15 \u00b7 25 items \u00b7 Ends Jan 21, 2027 05:00 UTC \u00b7 Platforms: windows, mac, linux</p><p>Includes:</p><ul><li>Tropico 6 - Return to Nature</li><li>Tropico 6 - Tropican Shores</li><li>Tropico 6 - El Prez Edition</li><li>Tropico 6 - Going Viral</li><li>Tropico 6 - New Frontiers</li><li>Tropico 6 - Festival</li><li>Tropico 6 - Caribbean Skies</li><li>Tropico 6 - Lobbyistico</li><li>Tropico 6 - Spitter</li><li>Tropico 6 - The Llama of Wall Street</li><li>Railway Empire</li></ul><p>\u2026and 14 more</p>",
+   "end_date": "2027-01-21T05:00:00.000Z",
+   "first_seen": "2026-12-30T21:17:58+00:00",
+   "image": "https://hb-prd.imgix.net/product-media/857a9d14eaa7f4e6bb12e10d3cf7b74a84ca451d.jpg",
+   "link": "https://www.humblebundle.com/games/kalypso-tycoons-tropico-6-complete-and-friends",
+   "title": "Kalypso Tycoons: Tropico 6 Complete & Friends"
   },
   "late-nightvisualnovels_lofiandheartbeats_bundle": {
    "category": "games",

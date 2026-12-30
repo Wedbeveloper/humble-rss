@@ -5,7 +5,7 @@
 <link>https://www.humblebundle.com/bundles</link>
 <description>New Humble Bundle bundles (software)</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:30:37 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:17:58 +0000</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://Wedbeveloper.github.io/humble-rss/software.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -239,6 +239,16 @@
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/b3f04e0526d4fd4c98f391f3b8637080e2a03ef0.jpg"/>
 </item>
 <item>
+<title>End of Year Unreal Engine Bundle</title>
+<link>https://www.humblebundle.com/software/endofyear-unrealenginebundle-softwarebundle</link>
+<guid isPermaLink="false">humble-endofyearunrealenginebundle_softwarebundle</guid>
+<category>software</category>
+<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $11,610.00 · 60 items · Ends Jan 01, 2027 03:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Monolith Megastructure&lt;/li&gt;&lt;li&gt;Sun Temple Modular Kit&lt;/li&gt;&lt;li&gt;Modular Legendary Forge&lt;/li&gt;&lt;li&gt;Beach House Modular Kit&lt;/li&gt;&lt;li&gt;Alien Portal&lt;/li&gt;&lt;li&gt;Fantasy Ruins&lt;/li&gt;&lt;li&gt;Runestone Forest&lt;/li&gt;&lt;li&gt;Medieval Fantasy City Kit&lt;/li&gt;&lt;li&gt;Fantasy Portal&lt;/li&gt;&lt;li&gt;Monolith Sanctuary&lt;/li&gt;&lt;li&gt;Sci-Fi Brutalist Palace&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 49 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/5bdbbd26a277f71428b4bf15faabe2aceb6999cc.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/5bdbbd26a277f71428b4bf15faabe2aceb6999cc.jpg"/>
+</item>
+<item>
 <title>The Card and Board Game Designer Bundle</title>
 <link>https://www.humblebundle.com/software/the-card-and-board-game-designer-bundle-software</link>
 <guid isPermaLink="false">humble-thecardandboardgamedesignerbundle_softwarebundle</guid>
@@ -377,16 +387,6 @@
 <description>&lt;p&gt;Full bundle: $5.00 · Value: $1,955.00 · 42 items · Ends Dec 28, 2026 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hero Characters Bundle&lt;/li&gt;&lt;li&gt;Monster, Beast, Dinosaur &amp;amp; Dragon Sound Effects Library&lt;/li&gt;&lt;li&gt;Medieval Fantasy RPG Sound Effects Library&lt;/li&gt;&lt;li&gt;Action Game Sounds Pack&lt;/li&gt;&lt;li&gt;RPG Background Music&lt;/li&gt;&lt;li&gt;Ancient Game&lt;/li&gt;&lt;li&gt;Game Epic Orchestra Collection Music Pack&lt;/li&gt;&lt;li&gt;Game Classical Orchestra Music Pack Vol I&lt;/li&gt;&lt;li&gt;RPG Town Music Vol 1&lt;/li&gt;&lt;li&gt;Apocalyptic Game&lt;/li&gt;&lt;li&gt;Empire Game&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 31 more&lt;/p&gt;</description>
 <media:content url="https://hb-prd.imgix.net/product-media/5b9150a4cd287d7e3a47587347189fdd9055d446.jpg" medium="image"/>
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/5b9150a4cd287d7e3a47587347189fdd9055d446.jpg"/>
-</item>
-<item>
-<title>End of Year Unreal Engine Bundle</title>
-<link>https://www.humblebundle.com/software/endofyear-unrealenginebundle-softwarebundle</link>
-<guid isPermaLink="false">humble-endofyearunrealenginebundle_softwarebundle</guid>
-<category>software</category>
-<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;Full bundle: $5.00 · Value: $11,610.00 · 60 items · Ends Dec 26, 2026 03:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Monolith Megastructure&lt;/li&gt;&lt;li&gt;Sun Temple Modular Kit&lt;/li&gt;&lt;li&gt;Modular Legendary Forge&lt;/li&gt;&lt;li&gt;Beach House Modular Kit&lt;/li&gt;&lt;li&gt;Alien Portal&lt;/li&gt;&lt;li&gt;Fantasy Ruins&lt;/li&gt;&lt;li&gt;Runestone Forest&lt;/li&gt;&lt;li&gt;Medieval Fantasy City Kit&lt;/li&gt;&lt;li&gt;Fantasy Portal&lt;/li&gt;&lt;li&gt;Monolith Sanctuary&lt;/li&gt;&lt;li&gt;Sci-Fi Brutalist Palace&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 49 more&lt;/p&gt;</description>
-<media:content url="https://hb-prd.imgix.net/product-media/5bdbbd26a277f71428b4bf15faabe2aceb6999cc.jpg" medium="image"/>
-<media:thumbnail url="https://hb-prd.imgix.net/product-media/5bdbbd26a277f71428b4bf15faabe2aceb6999cc.jpg"/>
 </item>
 <item>
 <title>The Ultimate Linux &amp; Programming Bundle</title>
