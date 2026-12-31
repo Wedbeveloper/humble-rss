@@ -5,7 +5,7 @@
 <link>https://www.humblebundle.com/bundles</link>
 <description>New Humble Bundle bundles (all bundles)</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:17:58 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 06:09:34 +0000</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://Wedbeveloper.github.io/humble-rss/all.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -479,6 +479,16 @@
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/a8d3895a05059114cfa43ebd953749777f5e8515.jpg"/>
 </item>
 <item>
+<title>Software Developer’s Handy Tools</title>
+<link>https://www.humblebundle.com/software/software-developers-handy-tools-software</link>
+<guid isPermaLink="false">humble-softwaredevelopershandytools_softwarebundle</guid>
+<category>software</category>
+<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
+<description>&lt;p&gt;Full bundle: $5.00 · Value: $4,327.74 · 26 items · Ends Jan 16, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Code Masterclass - The Complete Guide to Agentic Development&lt;/li&gt;&lt;li&gt;MCP Complete Guide – Build and Connect Tools for LLMs&lt;/li&gt;&lt;li&gt;GitOps in Practice with Argo CD and Argo Rollouts - The Complete Guide&lt;/li&gt;&lt;li&gt;Automation with Ansible - Hands-on DevOps&lt;/li&gt;&lt;li&gt;Terraform Masterclass: From Beginner to Advanced&lt;/li&gt;&lt;li&gt;Embedded Build Systems with GNU Tools and Makefiles&lt;/li&gt;&lt;li&gt;Application Security Testing and Debugging&lt;/li&gt;&lt;li&gt;Learn Splunk in 2025 - The Essential Training Guide (V2)&lt;/li&gt;&lt;li&gt;Docker for Developers 2026 - Microservices Project Workshop&lt;/li&gt;&lt;li&gt;Hands-On CI/CD with GitHub Actions - Absolute Practical&lt;/li&gt;&lt;li&gt;Jenkins for Beginners&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 15 more&lt;/p&gt;</description>
+<media:content url="https://hb-prd.imgix.net/product-media/d0d783eb5106697cb920c8d7ff7532e1c2bab621.jpg" medium="image"/>
+<media:thumbnail url="https://hb-prd.imgix.net/product-media/d0d783eb5106697cb920c8d7ff7532e1c2bab621.jpg"/>
+</item>
+<item>
 <title>Creators Unleashed! by Dynamite Comics</title>
 <link>https://www.humblebundle.com/books/creators-unleashed-by-dynamite-comics-bundle</link>
 <guid isPermaLink="false">humble-creatorsunleashedbydynamitecomics_bookbundle</guid>
@@ -577,16 +587,6 @@
 <description>&lt;p&gt;Full bundle: $5.00 · Value: $1,670.00 · 12 items · Ends Jan 04, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Christmas Decorations Megapack&lt;/li&gt;&lt;li&gt;The Christmas Market&lt;/li&gt;&lt;li&gt;Siege of Ponthus Environment&lt;/li&gt;&lt;li&gt;Frozen Norse Environment&lt;/li&gt;&lt;li&gt;Frozen Harbor Fortress (Unreal Engine)&lt;/li&gt;&lt;li&gt;American Drive | Modular Winter House (Unreal Engine)&lt;/li&gt;&lt;li&gt;Norwegian Winter Island Village Megapack&lt;/li&gt;&lt;li&gt;Modular Stylized Christmas Market (Unreal Engine)&lt;/li&gt;&lt;li&gt;Warm Christmas&lt;/li&gt;&lt;li&gt;Stylized Christmas Town (Unreal Engine)&lt;/li&gt;&lt;li&gt;Stylized Christmas Amusement Park (Unreal Engine)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 1 more&lt;/p&gt;</description>
 <media:content url="https://hb-prd.imgix.net/product-media/eb10bdc12af0d93661bda38191a8987560425766.jpg" medium="image"/>
 <media:thumbnail url="https://hb-prd.imgix.net/product-media/eb10bdc12af0d93661bda38191a8987560425766.jpg"/>
-</item>
-<item>
-<title>Software Developer’s Handy Tools</title>
-<link>https://www.humblebundle.com/software/software-developers-handy-tools-software</link>
-<guid isPermaLink="false">humble-softwaredevelopershandytools_softwarebundle</guid>
-<category>software</category>
-<pubDate>Tue, 15 Dec 2026 23:41:42 +0000</pubDate>
-<description>&lt;p&gt;Full bundle: $5.00 · Value: $4,327.74 · 26 items · Ends Jan 02, 2027 19:00 UTC&lt;/p&gt;&lt;p&gt;Includes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Code Masterclass - The Complete Guide to Agentic Development&lt;/li&gt;&lt;li&gt;MCP Complete Guide – Build and Connect Tools for LLMs&lt;/li&gt;&lt;li&gt;GitOps in Practice with Argo CD and Argo Rollouts - The Complete Guide&lt;/li&gt;&lt;li&gt;Automation with Ansible - Hands-on DevOps&lt;/li&gt;&lt;li&gt;Terraform Masterclass: From Beginner to Advanced&lt;/li&gt;&lt;li&gt;Embedded Build Systems with GNU Tools and Makefiles&lt;/li&gt;&lt;li&gt;Application Security Testing and Debugging&lt;/li&gt;&lt;li&gt;Learn Splunk in 2025 - The Essential Training Guide (V2)&lt;/li&gt;&lt;li&gt;Docker for Developers 2026 - Microservices Project Workshop&lt;/li&gt;&lt;li&gt;Hands-On CI/CD with GitHub Actions - Absolute Practical&lt;/li&gt;&lt;li&gt;Jenkins for Beginners&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;…and 15 more&lt;/p&gt;</description>
-<media:content url="https://hb-prd.imgix.net/product-media/d0d783eb5106697cb920c8d7ff7532e1c2bab621.jpg" medium="image"/>
-<media:thumbnail url="https://hb-prd.imgix.net/product-media/d0d783eb5106697cb920c8d7ff7532e1c2bab621.jpg"/>
 </item>
 <item>
 <title>Full Throttle Racing Bundle</title>
